@@ -1,5 +1,6 @@
 Welcome to the ceng-407-408-2022-2023-QR-Attendance wiki!
 
+Our project is Çankaya University Mobile Application. We aim to add QR Attendance, QR id check for school busses, and online course evaluation questionnaire features to our application.
 
 # Advisor
 * [Prof. Dr. Ahmet COŞAR](http://www.cankaya.edu.tr/akademik_birimler/cv/Prof.Dr.AhmetCO%C5%9EAR.html)
