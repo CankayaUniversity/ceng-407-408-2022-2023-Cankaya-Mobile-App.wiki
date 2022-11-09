@@ -8,3 +8,6 @@ Welcome to the ceng-407-408-2022-2023-QR-Attendance wiki!
 * [Furkan Doğan](https://github.com/furkan-dogan) - 201811409
 * [Mertcan Şeyda](https://github.com/MertcanSeyda) - 201511411
 * [İrem Bakar](https://github.com/irembakar) - 201911014
+# Contents
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-QR-Attendance/wiki/Project-Work-Plan)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-QR-Attendance/wiki/Literature-Review)
