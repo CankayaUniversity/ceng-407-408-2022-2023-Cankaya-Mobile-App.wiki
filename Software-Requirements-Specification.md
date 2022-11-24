@@ -1,6 +1,7 @@
 # 1. INTRODUCTION
 ***
 ## 1.1 Purpose 
+The purpose of this document is describing the mobile application whis is called Cankaya Mobile App: An application developed for Çankaya University which has several functions such as QR Attendance, QR Id Check for school buses and Online Course Evaluation Questionnaires. This application aims to digitizing the attendance process, preventing paper waste, reducing the possibility of forgery in documents for QR Attendance; minimizing the queue that occurs during identity checks at school entrances for QR ID Check; minimize the use of paper and the loss of time in the process of entering the questionnaires into the system for Online Course Evaluation Questionnaires. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the application. This document explains how concerns of the stakeholders are met.
 ## 1.2 Scope of Project
 ## 1.3 Glossary
 ## 1.4 Overview of the Document
@@ -8,6 +9,9 @@
 # 2. OVERALL DESCRIPTION
 ***
 ## 2.1 Product Perspective
+Cankaya Mobile App is a mobile application which is intended to operate on iOS and Android operating systems, containing QR Attendance, QR Id Check for school buses and Online Course Evaluation Questionnaires.
+
+The application has two different interfaces prepared for lecturers and students. When the lecturers open the application, the courses they are giving that semester will be displayed on the screen, and the course content will have options to create a QR code for taking attendance, view past attendance information and export the attendance. Another feature that lecturers will display will be QR Id check, which is for identity checks when boarding school buses. Clicking this option will open the camera. The last feature is for them to create and activate the survey. When students open the application, they will see QR Attendance and Id Check options for school buses. When the selection is made for both features, the camera will open. Students will be able to see the course evaluation survey only when the instructors activate it. They will not be able to perform any other action on the application without completing these surveys.
 ### 2.1.1. Development Methodology
 ## 2.2 User Characteristic
 ### 2.2.1. Participants
