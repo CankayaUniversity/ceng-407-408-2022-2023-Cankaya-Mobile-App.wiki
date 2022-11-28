@@ -33,15 +33,15 @@ We aim to develop our project with the agile project management method. This met
 ## 2.2 User Characteristic
 ### 2.2.1. Participants
 
-2.2.1.1. Participant must be an active student or employee (janitor etc.) of Cankaya University.
-2.2.1.2. Participant must have a Smartphone.
-2.2.1.3. Participant must have an Internet.
+* Participant must be an active student or employee (janitor etc.) of Cankaya University.
+* Participant must have a Smartphone.
+* Participant must have an Internet.
 
 ### 2.2.2. Admin
 
-2.2.2.1. Admin must be a lecturer of Cankaya University.
-2.2.2.2. Admin must have a Smartphone.
-2.2.2.3. Admin must have an Internet
+* Admin must be a lecturer of Cankaya University.
+* Admin must have a Smartphone.
+* Admin must have an Internet.
 
 # 3. REQUIREMENTS SPECIFICATION
 ***
@@ -56,7 +56,7 @@ For using CankayaMobileApp, requires smartphone which have camera for using QR T
 
 ### 3.1.3. Software interfaces
 
-There are no external software interface requirements.
+Jotform interface will be used for the surveys to be created.
 
 ### 3.1.4. Communications interfaces
 
@@ -80,6 +80,9 @@ App must run smoothly without any latency to keep the level of user experience h
 
 ### 3.4.2. Performance
 ### 3.4.3. Usability
+
+* It will be very easy, user-friendly and familiar to everyone, just like the apps we use almost every day.
+
 ### 3.4.4. Adaptability
 ### 3.4.5. Scalability
 ## 3.5 Safety Requirement
