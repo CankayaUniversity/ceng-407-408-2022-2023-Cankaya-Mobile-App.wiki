@@ -87,6 +87,8 @@ App must run smoothly without any latency to keep the level of user experience h
 ### 3.4.5. Scalability
 ## 3.5 Safety Requirement
 
+* The application was designed to be used by a student, on a phone only. It is not safe for the user if it is not entered from another phone or if it is entered by two different users from the same phone. The application can be blocked, and you can request a reset request from student affairs.
+
 # 4. REFERENCES
 ***
 [1] https://medium.com/atdijital/agile-%C3%A7evik-proje-y%C3%B6netimi-nedir-f07eaf0b172c
