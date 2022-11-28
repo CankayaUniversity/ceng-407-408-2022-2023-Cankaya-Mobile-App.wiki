@@ -6,6 +6,14 @@ The purpose of this document is describing the mobile application whis is called
 "Cankaya University Mobile Application" is a mobile application which is avaialable on iOS and Android operating systems. It is an application prepared to digitize, accelerate and facilitate some of the processes currently applied in our school such as attendance and School Id Check for school buses with QR Code Technology, Online Course Evaluation Questionnaires with Jotform, an online survey creation platform.
 
 ## 1.3 Glossary
+
+| TERM    | DEFINITION |
+| ------------- | ------------- |
+| QR | It is a type of barcode that can be read easily by a digital device and which stores information as a series of pixels in a square-shaped grid.  |
+| iOS  | It is an operating system used for mobile devices manufactured by Apple Inc.  |
+| Android  | It is a mobile operating system based on a modified version of the Linux kernel and other open-source software, designed primarily for touchscreen mobile devices such as smartphones and tablets.  |
+| Jotform  | It is a powerful online application that allows anyone to quickly create custom online forms  |
+
 ## 1.4 Overview of the Document
 
 # 2. OVERALL DESCRIPTION
@@ -27,11 +35,13 @@ We aim to develop our project with the agile project management method. This met
 
 2.2.1.1. Participant must be an active student or employee (janitor etc.) of Cankaya University.
 2.2.1.2. Participant must have a Smartphone.
+2.2.1.3. Participant must have an Internet.
 
 ### 2.2.2. Admin
 
 2.2.2.1. Admin must be a lecturer of Cankaya University.
 2.2.2.2. Admin must have a Smartphone.
+2.2.2.3. Admin must have an Internet
 
 # 3. REQUIREMENTS SPECIFICATION
 ***
