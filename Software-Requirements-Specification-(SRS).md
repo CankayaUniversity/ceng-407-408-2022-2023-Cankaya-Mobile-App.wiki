@@ -64,9 +64,10 @@ There are no external communications interface requirements
 
 ## 3.2 Functional Requirements
 ### 3.2.1. Profile Management Use Case
-### 3.2.2. Options Menu Use Case for Setting
-### 3.2.3. Training Mode Use Case
-### 3.2.4. Battlefield Mode Use Case
+### 3.2.2. Options Menu Use Case
+### 3.2.3. QR Attendance Use Case
+### 3.2.4. QR ID Check Use Case
+### 3.2.5. Course Evaluation Questionnaire Use Case
 ## 3.3 Performance Requirement
 
 App must run smoothly without any latency to keep the level of user experience high. Minimum requirements for running CankayaMobileApp are:
