@@ -66,8 +66,75 @@ There are no external communications interface requirements
 ### 3.2.1. Profile Management Use Case
 ### 3.2.2. Options Menu Use Case
 ### 3.2.3. QR Attendance Use Case
+Use Case: 
+* Add course to the system
+* Login to the course
+* Create QR code for course
+* Scan QR code for attendance
+* Collect attendance data
+* Access the attendance data
+
+Diagram:
+***
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Attendance.JPG)
+
+Brief Description:
+In this use case diagram, instructor add course to the system later on system create specific QR code for the course. Student scan this QR code for attendance, system collect student's data and instructor can receive the data via system's commune.
+
+Initial Step-By-Step Description:
+1.	Instructor adds course to the system for attendance tracking.
+2.	System creates QR code for course.
+3.	System uploads this QR code to the course page.
+4.	Student scans QR code with camera access.
+5.	System collects every single student data for attendance tracking.
+6.	Course instructor receives this data and attendance will be taken.
+
 ### 3.2.4. QR ID Check Use Case
+Use Case: 
+* Create QR code for ID check
+* Scan QR code for ID check
+* Access ID data from system
+* Collect data of passengers’ ID
+Diagram:
+***
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Id.JPG)
+
+Brief Description:
+In this use case diagram application provides an improvement to prevent the shuttle waiting queue at school entrances. Passengers get into shuttle by scanning the QR code created by system. System collect the data and security will check it on the school entrance.
+
+Initial Step-By-Step Description:
+1.	System creates QR code for each shuttle.
+2.	All passengers will scan QR code while get into shuttle.
+3.	System will store data for ID check.
+4.	Security will check data.
+
 ### 3.2.5. Course Evaluation Questionnaire Use Case
+Use Case: 
+* Add questionnaire
+* Fill in questionnaire
+* Add opinions/suggestions
+* Process questionnaire data
+* Show evaluation result
+* Access the results
+
+Diagram:
+***
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Questionnaire.JPG)
+
+Brief Description:
+In the survey section, while making the surveys about the courses more accessible through the application, it also allows to receive the suggestions and opinions of the students. Creation of questionnaire and evaluation part is arranged by instructor and the system.
+
+Initial Step-By-Step Description:
+1.	Course instructor creates questionnaire.
+2.	Student fills in questionnaire.
+3.	Student adds opinions/suggestions about the course and Çankaya University.
+4.	System processes the data.
+5.	System shows evaluation results to instructors.
+6.	Instructor of the course accesses the evaluation results and student’s opinions/suggestions.
+
 ## 3.3 Performance Requirement
 
 App must run smoothly without any latency to keep the level of user experience high. Minimum requirements for running CankayaMobileApp are:
