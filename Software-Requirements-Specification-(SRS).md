@@ -96,6 +96,7 @@ Use Case:
 * Scan QR code for ID check
 * Access ID data from system
 * Collect data of passengers’ ID
+
 Diagram:
 ***
 
