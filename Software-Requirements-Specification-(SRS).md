@@ -64,7 +64,45 @@ There are no external communications interface requirements
 
 ## 3.2 Functional Requirements
 ### 3.2.1. Profile Management Use Case
+Use Case: 
+* Login as Instructor
+* Login as Student
+* Exit
+
+Diagram:
+***
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Profile.JPG)
+Brief Description:
+
+It is required to login with the e-mail addresses used in the Çankaya University system. The application cannot be used without logging in. There are two options for user login: Instructor and Student. 
+
+Initial Step-By-Step Description:
+
+1.	Users must login to start the application.
+2.	If password or e-mail address is invalid, users should re-login.
+3.	Users can exit from the application using Exit button.
+
 ### 3.2.2. Options Menu Use Case
+Use Case: 
+* QR Attendance
+* QR ID Check
+* Course Evaluation Questionnaire
+* Exit
+
+Diagram:
+***
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Options.JPG)
+Brief Description:
+
+After successful login to the application user can display the menu and choose one of the functions such as QR Attendance, QR ID Check, Course Evaluation Questionnaire or Exit. 
+
+Initial Step-By-Step Description:
+
+1. If user selects QR Attendance button, according to the user type course name and QR code scan button for course attendance is displayed.
+2. If user selects QR ID Check button, according to the user type QR code scan button for ID check is displayed.
+3. If user selects Course Questionnaire button, course names later on course’s questionnaire is displayed.
+4. If user selects Exit button, main menu is displayed.
+
 ### 3.2.3. QR Attendance Use Case
 Use Case: 
 * Add course to the system
