@@ -14,6 +14,7 @@
 ### 2.1.3 Data Flow Diagram
 ### 2.1.4 Activity Diagram
 ### 2.1.5 Class Diagram
+![image](https://user-images.githubusercontent.com/99659331/210042290-8b75615d-0a40-499b-b4b9-4e773eefb555.png)
 ### 2.1.6 Sequence Diagram
 ## 2.2 User Interface Design
 ### 2.2.1. Profile Management  
