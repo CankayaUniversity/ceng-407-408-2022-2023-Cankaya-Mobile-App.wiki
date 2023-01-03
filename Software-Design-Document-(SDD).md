@@ -47,6 +47,9 @@ We are a group of senior students in computer engineering department who are int
 ***
 ## 2.1 Architectural Design
 ### 2.1.1. Problem Description
+* One of the purposes of creating the Cankaya University Mobile application is to overcome the difficulty of taking attendance in lessons, which we frequently encounter. Sometimes there are people who cannot sign because the signature paper is circulated incorrectly. Sometimes the lecturer forgets to give the signature paper and even though the lecture is over, lecturer and students has to wait in the classroom for a long time to sign it. In addition to such problems, it is a time-consuming process in general, and the paper and common pens that touch everyone's hand can pose a threat in terms of hygiene.
+ * There may be very long waiting times for the identity checks of the passengers when school buses enter the school. These checks are carried out by the security guards entering the shuttles in order, and by reading the passenger ID cards to the devices in their hands. This process can cause students and lecturers to be late for classes in the morning hours. 
+* The last problem is the course evaluation surveys used for complaints and suggestions about lessons and school. These questionnaires are distributed by the lecturers to the students just before the final exams. This may cause students who experience exam stress to be distracted, be more stressed and not be able to fill out the questionnaire correctly. In addition, the lecturers' processing of the questionnaires into the system causes a waste of time for them and causes a lot of paper wastage.
 ### 2.1.2 Technologies Used
 ### 2.1.3 Data Flow Diagram
 ### 2.1.4 Activity Diagram
