@@ -51,12 +51,12 @@ We are a group of senior students in computer engineering department who are int
  * There may be very long waiting times for the identity checks of the passengers when school buses enter the school. These checks are carried out by the security guards entering the shuttles in order, and by reading the passenger ID cards to the devices in their hands. This process can cause students and lecturers to be late for classes in the morning hours. 
 * The last problem is the course evaluation surveys used for complaints and suggestions about lessons and school. These questionnaires are distributed by the lecturers to the students just before the final exams. This may cause students who experience exam stress to be distracted, be more stressed and not be able to fill out the questionnaire correctly. In addition, the lecturers' processing of the questionnaires into the system causes a waste of time for them and causes a lot of paper wastage.
 ### 2.1.2. Technologies Used
-### 2.1.3.Data Flow Diagram
-### 2.1.4. Activity Diagram
-### 2.1.5. Class Diagram
+### 2.1.3. Activity Diagram
+### 2.1.4. Class Diagram
 ![image](https://user-images.githubusercontent.com/99659331/210042290-8b75615d-0a40-499b-b4b9-4e773eefb555.png)
 
 _Figure 1 Class Diagram of CankayaMobileApp_
+### 2.1.5. Sequence Diagram
 ## 2.2. Database Design
 ### 2.2.1. Student Information
 
@@ -80,8 +80,6 @@ _Figure 1 Class Diagram of CankayaMobileApp_
 | password | int | Password of Lecturer |
 | courses | string | Courses given by the Lecturer |
 
-
-### 2.1.6 SeqID of Stuuence Diagram
 ## 2.3 User Interface Design
 ### 2.3.1. Profile Management  
 ### 2.3.2. Home Page
