@@ -89,11 +89,48 @@ _Figure 1 Class Diagram of CankayaMobileApp_
 | courses | string | Courses given by the Lecturer |
 
 ## 2.3 User Interface Design
-### 2.3.1. Profile Management  
-### 2.3.2. Home Page
-### 2.3.3. 
-### 2.3.4. 
+### 2.3.1. Sign In Page 
+![image](https://user-images.githubusercontent.com/99659331/210644648-e633195a-c28d-4f40-ba87-6d01db517651.png)
 
+When the mobile application is opened for the first time, this screen will appear for both the student and the lecturer. When they write their school e-mail accounts, a confirmation code will be sent to this e-mail address. If authentication is provided when they enter this code, the registration process will be completed. This screen will not be encountered again. If an error is detected in the mail address or code, a warning message will be sent.
+### 2.3.2. Home Page
+![image](https://user-images.githubusercontent.com/99659331/210645469-c07a0a9f-a214-4ebc-9a63-7687e9bd7893.png)
+
+This screen will open to both the student and the lecturer each time the application is opened.
+### 2.3.3. Announcement Page
+![image](https://user-images.githubusercontent.com/99659331/210646318-dcececa2-2a9c-4e69-be18-360eddad474f.png)
+
+On this page, announcements about the school can be viewed. It will be the same for students and lecturers.
+
+### 2.3.4. QR Button (Available for only lecturer)
+![image](https://user-images.githubusercontent.com/99659331/210646828-f99f20ab-fbde-4952-b41f-d8cd7cff3132.png)
+
+When the QR button is pressed, two options will be presented to the lecturer. 
+
+### 2.3.5. QR Scan Page
+![image](https://user-images.githubusercontent.com/99659331/210649157-c93e98af-0008-4e0c-8be0-c3eae710501d.png)
+
+If the lecturer clicks on Camera option, this page will open. If the student clicks on the QR Button, they will be directed to this page directly.
+### 2.3.6. Attendance Page (Available for only lecturer)
+![image](https://user-images.githubusercontent.com/99659331/210649642-f8e2e75f-d05d-4c8a-9e23-425e6508fb93.png)
+
+Lecturer will see this page if he chooses "Attendance" from the options that appear when he/she clicks on the QR Button. After selecting the course he/she wants to take action from the drop down list, he/she will click on one of the "Create" or "View Attendance" buttons at the bottom. If the Lecturer clicks "Create", the application will generate a QR code and the lecturer will be presented with sharing options. When the "View Attendance" option is clicked, the attendance history of the selected course will be displayed and sharing options will be presented again.
+### 2.3.7. Profile Page
+![image](https://user-images.githubusercontent.com/99659331/210651997-842f6932-f4c9-4094-ba44-47f202a3ccf8.png)
+
+This page will contain the user's personal information.
+### 2.3.8. Survey Page (For Students)
+![image](https://user-images.githubusercontent.com/99659331/210652585-2ad59add-c0e5-445d-8c89-c24b53d3acf0.png)
+
+The Survey option will only be available for students when the lecturer activates it. When they can view it, they will need to fill out the questionnaires provided.
+### 2.3.9. Survey Page (Available for only lecturer)
+![image](https://user-images.githubusercontent.com/99659331/210653130-5d45ec2b-46f8-4161-a0aa-5d5425c55420.png)
+
+Clicking the Survey option for Lecturer will open two options. If the "Result" option is clicked, the results of the surveys will be displayed and there will be an option to share.
+### 2.3.10. Create Survey Page
+![image](https://user-images.githubusercontent.com/99659331/210654331-fd0fa483-0108-4dab-8124-f1f20a1a8a8c.png)
+
+If the "Create" option is clicked from the two options that appear when the Survey button is pressed, this page will open. After the lecturer selects the survey he/she wants to create, prepares the survey on the Jotform template that will appear, and clicks on the create button, the survey will be created and shared.
 # 3. USE CASE REALIZATIONS
 ***
 **CankayaMobileApp Project**
