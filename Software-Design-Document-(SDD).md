@@ -45,25 +45,48 @@ We are a group of senior students in computer engineering department who are int
 
 # 2. SYSTEM DESIGN
 ***
-## 2.1 Architectural Design
+## 2.1. Architectural Design
 ### 2.1.1. Problem Description
 * One of the purposes of creating the Cankaya University Mobile application is to overcome the difficulty of taking attendance in lessons, which we frequently encounter. Sometimes there are people who cannot sign because the signature paper is circulated incorrectly. Sometimes the lecturer forgets to give the signature paper and even though the lecture is over, lecturer and students has to wait in the classroom for a long time to sign it. In addition to such problems, it is a time-consuming process in general, and the paper and common pens that touch everyone's hand can pose a threat in terms of hygiene.
  * There may be very long waiting times for the identity checks of the passengers when school buses enter the school. These checks are carried out by the security guards entering the shuttles in order, and by reading the passenger ID cards to the devices in their hands. This process can cause students and lecturers to be late for classes in the morning hours. 
 * The last problem is the course evaluation surveys used for complaints and suggestions about lessons and school. These questionnaires are distributed by the lecturers to the students just before the final exams. This may cause students who experience exam stress to be distracted, be more stressed and not be able to fill out the questionnaire correctly. In addition, the lecturers' processing of the questionnaires into the system causes a waste of time for them and causes a lot of paper wastage.
-### 2.1.2 Technologies Used
-### 2.1.3 Data Flow Diagram
-### 2.1.4 Activity Diagram
-### 2.1.5 Class Diagram
+### 2.1.2. Technologies Used
+### 2.1.3.Data Flow Diagram
+### 2.1.4. Activity Diagram
+### 2.1.5. Class Diagram
 ![image](https://user-images.githubusercontent.com/99659331/210042290-8b75615d-0a40-499b-b4b9-4e773eefb555.png)
 
 _Figure 1 Class Diagram of CankayaMobileApp_
+## 2.2. Database Design
+### 2.2.1. Student Information
 
-### 2.1.6 Sequence Diagram
-## 2.2 User Interface Design
-### 2.2.1. Profile Management  
-### 2.2.2. Home Page
-### 2.2.3. 
-### 2.2.4. 
+| Attribute Name | Type | Description |
+| ------------- | ------------- | ------------- |
+| student_ID | int  | ID of Student |
+| first_name | string | First Name of Student |
+| last_name | string | Last Name of Student |
+| email | string | Email address for Student |
+| class | int | Class of Student |
+| faculty | string | Faulty of Student |
+| department | string | Department of Student |
+| advisor | string | Advisor of Student |
+
+### 2.2.2. Lecturer Information
+| Attribute Name | Type | Description |
+| ------------- | ------------- | ------------- |
+| email | string | Email address for Lecturer |
+| first_name | string | First Name of Lecturer |
+| last_name | string | Last Name of Lecturer |
+| password | int | Password of Lecturer |
+| courses | string | Courses given by the Lecturer |
+
+
+### 2.1.6 SeqID of Stuuence Diagram
+## 2.3 User Interface Design
+### 2.3.1. Profile Management  
+### 2.3.2. Home Page
+### 2.3.3. 
+### 2.3.4. 
 
 # 3. USE CASE REALIZATIONS
 ***
