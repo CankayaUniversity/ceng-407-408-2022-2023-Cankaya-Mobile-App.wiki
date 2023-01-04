@@ -90,7 +90,7 @@ _Figure 1 Class Diagram of CankayaMobileApp_
 ***
 **CankayaMobileApp Project**
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/3.ProjectComponents.jpeg)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/3.ProjectComponents.png)
 
 _Figure 2 Project Components of CankayaMobileApp_
 
