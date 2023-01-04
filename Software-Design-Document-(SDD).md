@@ -59,6 +59,7 @@ We are a group of senior students in computer engineering department who are int
 * Survey building: Jotform
 
 ### 2.1.3. Activity Diagram
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/ActivityDiagram.PNG)
 ### 2.1.4. Class Diagram
 ![image](https://user-images.githubusercontent.com/99659331/210042290-8b75615d-0a40-499b-b4b9-4e773eefb555.png)
 
