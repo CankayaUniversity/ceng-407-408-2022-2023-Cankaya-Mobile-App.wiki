@@ -65,6 +65,12 @@ We are a group of senior students in computer engineering department who are int
 
 _Figure 1 Class Diagram of CankayaMobileApp_
 ### 2.1.5. Sequence Diagram
+#### 2.1.5.1. Login Sequence Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Login_Sequence.JPG)
+#### 2.1.5.2. Questionnaire Sequence Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Questionnaire_Sequence.JPG)
+#### 2.1.5.3. QR Attendance and ID Check Sequence Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/QR_Sequence.JPG)
 ## 2.2. Database Design
 ### 2.2.1. Student Information
 
