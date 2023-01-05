@@ -188,13 +188,11 @@ App must run smoothly without any latency to keep the level of user experience h
 
 * The application can be used with all smartphones and can be easily used with the phones we carry in our daily life.
 
-### 3.4.2. Performance
-### 3.4.3. Usability
+### 3.4.2. Usability
 
 * It will be very easy, user-friendly and familiar to everyone, just like the apps we use almost every day.
 
-### 3.4.4. Adaptability
-### 3.4.5. Scalability
+
 ## 3.5 Safety Requirement
 
 * The application was designed to be used by a student, on a phone only. It is not safe for the user if it is not entered from another phone or if it is entered by two different users from the same phone. The application can be blocked, and you can request a reset request from student affairs.
