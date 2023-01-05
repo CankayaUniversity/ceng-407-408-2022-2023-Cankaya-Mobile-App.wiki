@@ -18,7 +18,6 @@ The only thing required to use the ID Check, QR Attendance, which are solved wit
 | Android  | It is a mobile operating system based on a modified version of the Linux kernel and other open-source software, designed primarily for touchscreen mobile devices such as smartphones and tablets.  |
 
 
-## 1.4 Overview of the Document
 
 # 2. OVERALL DESCRIPTION
 ***
