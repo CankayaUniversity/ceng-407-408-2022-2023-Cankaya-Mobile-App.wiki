@@ -148,9 +148,9 @@ _Figure 2 Project Components of CankayaMobileApp_
 Components of the CankayaMobileApp Project are shown in the Figure 2. All designed systems of the mobile app are displayed in the block diagram in the figure. There are four main components of the system which have their own sub-systems.
 ### 3.1.1. GUI Design
 GUI design is responsible for interaction between the users and the system. There are five sub-systems in this design which are Home Page, Announcements, QR Button, Profile, and Survey. There is one main-system in this design which is Log in. Log in is a start page, participant should login the system. After logging in, it will be determined that the user is a lecturer or student according to the e-mail extension logged in, and a suitable interface and set of settings will appear.
-####3.1.1.1. Student Interface
+#### 3.1.1.1. Student Interface
 There are five tabs in this interface which are Home Page, Announcements, QR Button, Profile, and Survey. Students can enter each tab, read and follow the updated university articles. In the QR tab, student can press the button and read the code directly from the camera and record own attendance.
-####3.1.1.2. Lecturer Interface
+#### 3.1.1.2. Lecturer Interface
 It has the same design as the students. There are two differences, the first difference is that when the qr button is clicked, 2 more tabs are opened, one of them is camera and the other one is attendance. The second difference is that when the survey button is clicked, 2 tabs are opened, one is create and the other is result.
 ### 3.1.2. QR Design
 There will be a QR Button in the middle of the bottom of the app. Clicking this button will open the phone's own camera for QR reading.
