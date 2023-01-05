@@ -5,9 +5,9 @@ The purpose of this document is describing the mobile application whis is called
 ## 1.2 Scope of Project
 QR code started to play a big role in our daily life. With the Cankaya University Mobile Application, we aim to take advantage of the fast and easy process opportunities provided by the QR code. Quick Response, QR code in short, is a special code encoded with black dots in a white square background. The location and shape of these black dots in the white square background allows encoding of different information.
 
-The main purpose of creating the Cankaya University Mobile application is to overcome the difficulty of taking attendance in lessons, which we frequently encounter, and to eliminate problems such as long shuttle queues at school entrances. When we addressed all these problems, we realized that the solution could be solved with QR codes, which are used frequently today. Another feature of our application is the questionnaires used for complaints and suggestions about lessons and school. We aim to use the online survey editing platform called Jotform in the survey feature.
+The main purpose of creating the Cankaya University Mobile application is to overcome the difficulty of taking attendance in lessons, which we frequently encounter, and to eliminate problems such as long shuttle queues at school entrances. When we addressed all these problems, we realized that the solution could be solved with QR codes, which are used frequently today. Another feature of our application is the questionnaires used for complaints and suggestions about lessons and school.
 
-The only thing required to use the ID Check, QR Attendance, which are solved with the QR code and Jotform supported Course Evaluation Questionnaire features will be for the users to have a smartphone with a camera.
+The only thing required to use the ID Check, QR Attendance, which are solved with the QR code, and the Course Evaluation Questionnaire features will be for the users to have a smartphone with a camera.
 
 ## 1.3 Glossary
 
@@ -16,7 +16,7 @@ The only thing required to use the ID Check, QR Attendance, which are solved wit
 | QR | It is a type of barcode that can be read easily by a digital device and which stores information as a series of pixels in a square-shaped grid.  |
 | iOS  | It is an operating system used for mobile devices manufactured by Apple Inc.  |
 | Android  | It is a mobile operating system based on a modified version of the Linux kernel and other open-source software, designed primarily for touchscreen mobile devices such as smartphones and tablets.  |
-| Jotform  | It is a powerful online application that allows anyone to quickly create custom online forms  |
+
 
 ## 1.4 Overview of the Document
 
@@ -28,7 +28,7 @@ Cankaya Mobile App is a mobile application which is intended to operate on iOS a
 The application has two different interfaces prepared for lecturers and students. When the lecturers open the application, the courses they are giving that semester will be displayed on the screen, and the course content will have options to create a QR code for taking attendance, view past attendance information and export the attendance. When lecturers want to take attendance; they will have two options: before or during the class, they can choose the course they will take and create a QR code, then print the code and take it to the class, or by clicking on the e-mail option, sending the QR code to their e-mail address and project the code on the projection screen in the classroom, they can take attendance. Leturers can view their attendance history on the screen. They can also export the selected attendance record to a Word file. 
 Another feature that lecturers will display will be QR Id check, which is for identity checks when boarding school buses.The interface of the QR Bus feature will be the same for students and lecturers. When this option is clicked, the camera will open and the QR code at the entrance of the services will be scanned while boarding the service, and the driver will control the screen. If the person is verified to be from the school, a green message will appear on the screen, and if not verified, a red warning will appear. The driver will control it. 
 
-The last feature is for the lecturers is to create and activate the course evaluation questionnaires. They can prepare course evaluation questionnaires with Jotform and activate them whenever they want.
+The last feature is for the lecturers is to create and activate the course evaluation questionnaires. They can prepare course evaluation questionnaires via app and activate them whenever they want.
 
  When students open the application, they will see QR Attendance and Id Check options for school buses. When the selection is made for both features, the camera will open. The QR Bus interface was explained in the previous paragraph. For QR Attendance, students will scan the QR Code  and close the application. Students will be able to see the course evaluation survey only when the instructors activate it. They will not be able to perform any other action on the application without completing these surveys.
 
@@ -60,7 +60,7 @@ For using CankayaMobileApp, requires smartphone which have camera for using QR T
 
 ### 3.1.3. Software interfaces
 
-Jotform interface will be used for the surveys to be created.
+Survey templates will be used for the surveys to be created.
 
 ### 3.1.4. Communications interfaces
 
