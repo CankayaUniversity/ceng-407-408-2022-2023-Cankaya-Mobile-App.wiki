@@ -56,7 +56,6 @@ We are a group of senior students in computer engineering department who are int
 * Programming Language: JavaScript
 * Framework: React Native (Facebook)
 * Database: Firebase (Google)
-* Survey building: Jotform
 
 ### 2.1.3. Activity Diagram
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/ActivityDiagram.PNG)
@@ -136,7 +135,7 @@ Clicking the Survey option for Lecturer will open two options. If the "Result" o
 ### 2.3.10. Create Survey Page
 ![image](https://user-images.githubusercontent.com/99659331/210654331-fd0fa483-0108-4dab-8124-f1f20a1a8a8c.png)
 
-If the "Create" option is clicked from the two options that appear when the Survey button is pressed, this page will open. After the lecturer selects the survey he/she wants to create, prepares the survey on the Jotform template that will appear, and clicks on the create button, the survey will be created and shared.
+If the "Create" option is clicked from the two options that appear when the Survey button is pressed, this page will open. After the lecturer selects the survey he/she wants to create, prepares the survey on the template that will appear, and clicks on the create button, the survey will be created and shared.
 # 3. USE CASE REALIZATIONS
 ***
 **CankayaMobileApp Project**
