@@ -74,7 +74,7 @@ Use Case:
 
 Diagram:
 ***
-![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Profile.JPG)
+![image](https://user-images.githubusercontent.com/99659331/210880600-93128b0f-94ff-442c-8ed5-2343cf96bb37.png)
 
 Brief Description:
 
