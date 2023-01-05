@@ -68,22 +68,22 @@ There are no external communications interface requirements
 ## 3.2 Functional Requirements
 ### 3.2.1. Profile Management Use Case
 Use Case: 
-* Login as Instructor
-* Login as Student
-* Exit
+* Sign in as Lecturer
+* Sign in as Student
+
 
 Diagram:
 ***
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Profile.JPG)
+
 Brief Description:
 
-It is required to login with the e-mail addresses used in the Çankaya University system. The application cannot be used without logging in. There are two options for user login: Instructor and Student. 
+It is required to sign in with the e-mail addresses used in the Çankaya University system. The application cannot be used without signing in. There are two options for user sign in: Lecturer and Student.
 
 Initial Step-By-Step Description:
 
-1.	Users must login to start the application.
-2.	If password or e-mail address is invalid, users should re-login.
-3.	Users can exit from the application using Exit button.
+1.	Users must sign in to start the application.
+2.	If password or e-mail address is invalid, users should try again.
 
 ### 3.2.2. Options Menu Use Case
 Use Case: 
