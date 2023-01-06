@@ -72,6 +72,7 @@ _Figure 1 Class Diagram of CankayaMobileApp_
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/QR_Sequence.JPG)
 ### 2.1.6. Entity-Relationship (ER) Diagram
 
+![image](https://user-images.githubusercontent.com/99659331/210978316-5d0d44af-5dd1-4aab-b030-39bdeb9704e2.png)
 ## 2.2 User Interface Design
 ### 2.2.1. Sign In Page 
 ![image](https://user-images.githubusercontent.com/99659331/210644648-e633195a-c28d-4f40-ba87-6d01db517651.png)
