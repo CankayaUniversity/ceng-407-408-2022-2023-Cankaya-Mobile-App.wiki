@@ -52,6 +52,14 @@ This part includes test cases and test plan of Profile Page. This page includes 
 #### 5.4.2. Test Cases
 ### 5.5. Profile Page (PP)
 #### 5.5.1. Subfeatures to be tested
+##### 5.5.1.1. Drop-down list (PP.DDL)
+User can see the options and choose the option to view related information from the drop-down list. 
+##### 5.5.1.2. Database Connection (PP.DC)
+Every page in Profile Page shows personal information about user. Therefore, it shoul be tested whether it has a connection with the database.
+##### 5.5.1.3. Home Page Button (PP.HPB)
+This page is displayed by default when the Profile Button is selected. Home Page can also be selected from the drop-down list. User can see their personal information in this page.
+##### 5.5.1.4. Transcript Button(PP.TB)
+Only students can view this page. Students can see their transcripts by tapping the Transcript Button from the drop-down list.
 #### 5.5.2. Test Cases
 ### 5.6. Survey Page (SP) 
 #### 5.6.1. Subfeatures to be tested
