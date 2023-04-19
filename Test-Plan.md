@@ -39,41 +39,92 @@ This part includes test cases and test plan of Profile Page. This page includes 
 [2] [CENG408_Group13_SDD](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/wiki/Software-Design-Document-(SDD))
 ## 5. TEST DESIGN SPECIFICATIONS
 ### 5.1. Login Page (LP)
-#### 5.1.1. Subfeatures to be tested
-#### 5.1.2. Test Cases
+### 5.1.1. Subfeatures to be tested
+### 5.1.2. Test Cases
 ### 5.2. Home Page (HP)
-#### 5.2.1. Subfeatures to be tested
-#### 5.2.2. Test Cases
+### 5.2.1. Subfeatures to be tested
+### 5.2.2. Test Cases
 ### 5.3. Announcement Page (AP)
-#### 5.3.1. Subfeatures to be tested
-#### 5.3.2. Test Cases
+### 5.3.1. Subfeatures to be tested
+### 5.3.2. Test Cases
 ### 5.4. QR Page (QP)
-#### 5.4.1. Subfeatures to be tested
-#### 5.4.2. Test Cases
+### 5.4.1. Subfeatures to be tested
+### 5.4.2. Test Cases
 ### 5.5. Profile Page (PP)
-#### 5.5.1. Subfeatures to be tested
-##### 5.5.1.1. Drop-down list (PP.DDL)
-User can see the options and choose the option to view related information from the drop-down list. 
-##### 5.5.1.2. Database Connection (PP.DC)
+### 5.5.1. Subfeatures to be tested
+### 5.5.1.1. Database Connection (PP.DC)
 Every page in Profile Page shows personal information about user. Therefore, it shoul be tested whether it has a connection with the database.
-##### 5.5.1.3. Home Page Button (PP.HPB)
+### 5.5.1.2. Drop-down list (PP.DDL)
+User can see the options and choose the option to view related information from the drop-down list. 
+### 5.5.1.3. Home Page Button (PP.HPB)
 This page is displayed by default when the Profile Button is selected. Home Page can also be selected from the drop-down list. User can see their personal information in this page.
-##### 5.5.1.4. HES Code Button (PP.HCB)
+### 5.5.1.4. HES Code Page Button (PP.HCB)
 User's HES Code information is displayed when this button is clicked from the drop-down list by the user. 
-##### 5.5.1.5. Transcript Button (PP.TBB)
+### 5.5.1.5. Transcript Button (PP.TB)
 Only students can view this page. Students can see their transcripts by tapping the Transcript Button from the drop-down list.
-##### 5.5.1.6. Taken Courses Button (PP.TCB)
+### 5.5.1.6. Taken Courses Button (PP.TCB)
 The courses taken by the student at that time semester will be displayed when this button is clicked from the drop-down list.
-##### 5.5.1.7. Fee Information Button (PP.FIB)
+### 5.5.1.7. Fee Information Button (PP.FIB)
 Student's fee information and history will be displayed when this button is clicked from the drop-down list.
-##### 5.5.1.8. Course Schedule Button (PP.CSB)
+### 5.5.1.8. Course Schedule Button (PP.CSB)
 User's weekly course schedule will be displayed when this button is clicked from the drop-down list.
-##### 5.5.1.9. Official Records Button (PP.ORB)
+### 5.5.1.9. Official Records Button (PP.ORB)
 A record of the user's official developments regarding the school (registration time, scholarship update information) will be displayed when this button is clicked from the drop-down list.
-##### 5.5.1.10. Proficiency Results Button (PP.PRB)
+### 5.5.1.10. Proficiency Results Button (PP.PRB)
 Student's proficiency results will be displayed when this button is clicked from the drop-down list.
-#### 5.5.2. Test Cases
+### 5.5.2. Test Cases
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.DC.01 | 3.3.1 | H | Since all the pages in the Profile Page contains personal information about the user, database connection and the accuracy of the information should be checked. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.DDL.01 | | M | Select the drop-down list icon in the upper left corner of the profile page. |
+| PP.DDL.02 | | L | Select the drop-down list icon again to close it. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.HPB.01 | | M | After selecting the Profile Page, Home Page is opened by default. User's personal information is displayed. |
+| PP.HPB.02 | | M | Select the Home Page Button from the drop-down list. User's personal information is displayed. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.HCB.01 | | M | Select the HES Code Button from the drop-down list. User's HES Code information is displayed. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.TB.01 | | M | Select the Transcript Button from the drop-down list. Student's Transcript is displayed. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.TCB.01 | | M | Select the Taken Courses Button from the drop-down list. Courses taken by the student is displayed. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.FIB.01 | | M | Select the Fee Information Button from the drop-down list. Student's Fee information is displayed. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.CSB.01 | | M | Select the Course Schedule Button from the drop-down list. Student's weekly schedule is displayed. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.ORB.01 | | M | Select the Official Records Button from the drop-down list. User's official records are displayed. |
+
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.PRB.01 | | M | Select the Proficiency Results Button from the drop-down list. Student's proficiency results are displayed. |
+
 ### 5.6. Survey Page (SP) 
-#### 5.6.1. Subfeatures to be tested
-#### 5.6.2. Test Cases
+### 5.6.1. Subfeatures to be tested
+### 5.6.2. Test Cases
 ## 6. DETAILED TEST CASES
