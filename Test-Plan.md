@@ -58,8 +58,20 @@ User can see the options and choose the option to view related information from 
 Every page in Profile Page shows personal information about user. Therefore, it shoul be tested whether it has a connection with the database.
 ##### 5.5.1.3. Home Page Button (PP.HPB)
 This page is displayed by default when the Profile Button is selected. Home Page can also be selected from the drop-down list. User can see their personal information in this page.
-##### 5.5.1.4. Transcript Button(PP.TB)
+##### 5.5.1.4. HES Code Button (PP.HCB)
+User's HES Code information is displayed when this button is clicked from the drop-down list by the user. 
+##### 5.5.1.5. Transcript Button (PP.TBB)
 Only students can view this page. Students can see their transcripts by tapping the Transcript Button from the drop-down list.
+##### 5.5.1.6. Taken Courses Button (PP.TCB)
+The courses taken by the student at that time semester will be displayed when this button is clicked from the drop-down list.
+##### 5.5.1.7. Fee Information Button (PP.FIB)
+Student's fee information and history will be displayed when this button is clicked from the drop-down list.
+##### 5.5.1.8. Course Schedule Button (PP.CSB)
+User's weekly course schedule will be displayed when this button is clicked from the drop-down list.
+##### 5.5.1.9. Official Records Button (PP.ORB)
+A record of the user's official developments regarding the school (registration time, scholarship update information) will be displayed when this button is clicked from the drop-down list.
+##### 5.5.1.10. Proficiency Results Button (PP.PRB)
+Student's proficiency results will be displayed when this button is clicked from the drop-down list.
 #### 5.5.2. Test Cases
 ### 5.6. Survey Page (SP) 
 #### 5.6.1. Subfeatures to be tested
