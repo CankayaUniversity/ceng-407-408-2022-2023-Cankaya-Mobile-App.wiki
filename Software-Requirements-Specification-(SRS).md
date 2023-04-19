@@ -177,11 +177,14 @@ Initial Step-By-Step Description:
 5.	System shows evaluation results to instructors.
 6.	Instructor of the course accesses the evaluation results and student’s opinions/suggestions.
 
-## 3.3 Performance Requirement
+## 3.3 Performance Requirements
 
 App must run smoothly without any latency to keep the level of user experience high. Minimum requirements for running CankayaMobileApp are:
 
 * Operating system: iOS (iOS 11 or higher), Android (Android 9 Pie or higher)
+
+### 3.3.1. Database Requirement
+* In this project, we will create all the required data ourselves with Firebase. We will add the information of our project team as students and a few of our lecturers to the database we have created.
 
 ## 3.4 Software System attributes
 ### 3.4.1. Portability
