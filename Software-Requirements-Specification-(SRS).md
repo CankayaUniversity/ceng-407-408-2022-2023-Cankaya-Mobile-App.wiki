@@ -66,7 +66,65 @@ Survey templates will be used for the surveys to be created.
 There are no external communications interface requirements
 
 ## 3.2 Functional Requirements
-### 3.2.1. Profile Management Use Case
+### 3.2.1. Home Page Use Case
+Use Case: 
+* Access to the Cankaya University Web Site
+
+
+Diagram:
+***
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/HomePage.JPG)
+
+Brief Description:
+
+Users can easily access the Cankaya University's Website while using the application.
+
+Initial Step-By-Step Description:
+
+1.	Users start the application.
+2.	Users access to the Cankaya University web site.
+
+### 3.2.2. Announcement Page Use Case
+Use Case: 
+* Access to the Cankaya University Web Site – Announcement Page
+
+
+Diagram:
+***
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/AnnouncementPage.JPG)
+
+Brief Description:
+
+Users can easily stay informed about announcements by accessing the Cankaya University Web Site- Announcement Page.
+
+Initial Step-By-Step Description:
+
+1.	Users start the application.
+2.	Users access to the Cankaya University web site – Announcement Page.
+
+### 3.2.3. Profile Page Use Case
+Use Case: 
+* Access to the Personal data
+* Access to Fee information
+* Access to the HES Code
+* Access to Course data - Transcript
+
+
+Diagram:
+***
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/ProfilePage.JPG)
+
+Brief Description:
+
+In the Profile Page section, users can access personal information, the courses they are registered for, and data related to these courses. It functions like a Cankaya University Student Information System.
+
+Initial Step-By-Step Description:
+
+1.	Users access the Profile Page.
+2.	Users can view their personal information.
+3.	Users can view Taken Courses, Course Schedule, Official Records, Proficiency Results.
+
+### 3.2.4. Profile Management Use Case
 Use Case: 
 * Sign in as Lecturer
 * Sign in as Student
@@ -77,36 +135,34 @@ Diagram:
 ![image](https://user-images.githubusercontent.com/99659331/210880600-93128b0f-94ff-442c-8ed5-2343cf96bb37.png)
 
 Brief Description:
-
 It is required to sign in with the e-mail addresses used in the Çankaya University system. The application cannot be used without signing in. There are two options for user sign in: Lecturer and Student.
 
 Initial Step-By-Step Description:
-
 1.	Users must sign in to start the application.
 2.	If password or e-mail address is invalid, users should try again.
 
-### 3.2.2. Options Menu Use Case
+### 3.2.5. Options Menu Use Case
 Use Case: 
 * QR Attendance
 * QR ID Check
 * Course Evaluation Questionnaire
 * Exit
 
+
 Diagram:
 ***
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/Options.JPG)
-Brief Description:
 
+Brief Description:
 After successful login to the application user can display the menu and choose one of the functions such as QR Attendance, QR ID Check, Course Evaluation Questionnaire or Exit. 
 
 Initial Step-By-Step Description:
-
 1. If user selects QR Attendance button, according to the user type course name and QR code scan button for course attendance is displayed.
 2. If user selects QR ID Check button, according to the user type QR code scan button for ID check is displayed.
 3. If user selects Course Questionnaire button, course names later on course’s questionnaire is displayed.
 4. If user selects Exit button, main menu is displayed.
 
-### 3.2.3. QR Attendance Use Case
+### 3.2.6. QR Attendance Use Case
 Use Case: 
 * Add course to the system
 * Login to the course
@@ -131,7 +187,7 @@ Initial Step-By-Step Description:
 5.	System collects every single student data for attendance tracking.
 6.	Course instructor receives this data and attendance will be taken.
 
-### 3.2.4. QR ID Check Use Case
+### 3.2.7. QR ID Check Use Case
 Use Case: 
 * Create QR code for ID check
 * Scan QR code for ID check
@@ -152,7 +208,7 @@ Initial Step-By-Step Description:
 3.	System will store data for ID check.
 4.	Security will check data.
 
-### 3.2.5. Course Evaluation Questionnaire Use Case
+### 3.2.8. Course Evaluation Questionnaire Use Case
 Use Case: 
 * Add questionnaire
 * Fill in questionnaire
