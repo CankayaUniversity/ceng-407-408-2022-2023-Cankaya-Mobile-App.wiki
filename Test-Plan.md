@@ -80,51 +80,61 @@ Student's proficiency results will be displayed when this button is clicked from
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.DDL.01 | | M | Select the drop-down list icon in the upper left corner of the profile page. |
-| PP.DDL.02 | | L | Select the drop-down list icon again to close it. |
+| PP.DDL.01 | 3.2.3 | M | Select the drop-down list icon in the upper left corner of the profile page. |
+| PP.DDL.02 | 3.2.3 | L | Select the drop-down list icon again to close it. |
 
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.HPB.01 | | M | After selecting the Profile Page, Home Page is opened by default. User's personal information is displayed. |
-| PP.HPB.02 | | M | Select the Home Page Button from the drop-down list. User's personal information is displayed. |
+| PP.HPB.01 | 3.2.3 | M | After selecting the Profile Page, Home Page is opened by default. User's personal information is displayed. |
+| PP.HPB.02 | 3.2.3 | M | Select the Home Page Button from the drop-down list. User's personal information is displayed. |
 
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.HCB.01 | | M | Select the HES Code Button from the drop-down list. User's HES Code information is displayed. |
+| PP.HCB.01 | 3.2.3 | M | Select the HES Code Button from the drop-down list. User's HES Code information is displayed. |
 
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.TB.01 | | M | Select the Transcript Button from the drop-down list. Student's Transcript is displayed. |
+| PP.TB.01 | 3.2.3 | M | Select the Transcript Button from the drop-down list. Student's Transcript is displayed. |
 
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.TCB.01 | | M | Select the Taken Courses Button from the drop-down list. Courses taken by the student is displayed. |
+| PP.TCB.01 | 3.2.3 | M | Select the Taken Courses Button from the drop-down list. Courses taken by the student is displayed. |
 
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.FIB.01 | | M | Select the Fee Information Button from the drop-down list. Student's Fee information is displayed. |
+| PP.FIB.01 | 3.2.3 | M | Select the Fee Information Button from the drop-down list. Student's Fee information is displayed. |
 
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.CSB.01 | | M | Select the Course Schedule Button from the drop-down list. Student's weekly schedule is displayed. |
+| PP.CSB.01 | 3.2.3 | M | Select the Course Schedule Button from the drop-down list. Student's weekly schedule is displayed. |
 
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.ORB.01 | | M | Select the Official Records Button from the drop-down list. User's official records are displayed. |
+| PP.ORB.01 | 3.2.3 | M | Select the Official Records Button from the drop-down list. User's official records are displayed. |
 
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| PP.PRB.01 | | M | Select the Proficiency Results Button from the drop-down list. Student's proficiency results are displayed. |
+| PP.PRB.01 | 3.2.3 | M | Select the Proficiency Results Button from the drop-down list. Student's proficiency results are displayed. |
 
 ### 5.6. Survey Page (SP) 
 ### 5.6.1. Subfeatures to be tested
 ### 5.6.2. Test Cases
 ## 6. DETAILED TEST CASES
+| TC_ID| PP.DC.01 |
+|---|---|
+| Purpose | |
+| Requirements | 3.3.1 |
+| Priority | High |
+| Estimated Time Needed |
+| Dependency |
+| Setup |
+| Procedure | 
+| Cleanup |
