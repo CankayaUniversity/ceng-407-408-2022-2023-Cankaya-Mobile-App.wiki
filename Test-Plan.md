@@ -128,13 +128,27 @@ Student's proficiency results will be displayed when this button is clicked from
 ### 5.6.1. Subfeatures to be tested
 ### 5.6.2. Test Cases
 ## 6. DETAILED TEST CASES
-| TC_ID| PP.DC.01 |
-|---|---|
-| Purpose | |
-| Requirements | 3.3.1 |
-| Priority | High |
-| Estimated Time Needed |
-| Dependency |
-| Setup |
-| Procedure | 
-| Cleanup |
+### 6.1. PP.DC.01
+![image](https://user-images.githubusercontent.com/99659331/233666974-3cbf510e-0249-4c73-b16f-fa66b0feaae0.png)
+### 6.2. PP.DDL.01
+![image](https://user-images.githubusercontent.com/99659331/233674379-82ccfde1-0f8c-46a0-a892-3effc14124b5.png)
+### 6.3. PP.DDL.02
+![image](https://user-images.githubusercontent.com/99659331/233675746-54e2f71a-1d53-4717-9076-34f909bf44e7.png)
+### 6.4. PP.HPB.01
+![image](https://user-images.githubusercontent.com/99659331/233677795-7000bf2b-37db-49e2-bc9f-d8546c607a8e.png)
+### 6.5. PP.HPB.02
+![image](https://user-images.githubusercontent.com/99659331/233677234-6a3f27e6-f78a-457e-8a0e-cf5eec7a56bd.png)
+### 6.6. PP.HCB.01
+![image](https://user-images.githubusercontent.com/99659331/233681674-92796f75-57fe-41c9-a539-596b51f5d36d.png)
+### 6.7. PP.TB.01
+![image](https://user-images.githubusercontent.com/99659331/233681973-f40de5e3-91c9-429a-b551-50b4782efc8e.png)
+### 6.8. PP.TCB.01
+![image](https://user-images.githubusercontent.com/99659331/233684922-293b68cc-be3c-44ef-abff-77582f901e8d.png)
+### 6.9. PP.FIB.01
+![image](https://user-images.githubusercontent.com/99659331/233684637-c823beb8-46f0-4db8-8271-6629e830e4c5.png)
+### 6.10. PP.CSB.01
+![image](https://user-images.githubusercontent.com/99659331/233683893-91785c2a-201c-474c-952a-87d0a0640779.png)
+### 6.11. PP.ORB.01
+![image](https://user-images.githubusercontent.com/99659331/233683530-745966c6-76ff-4f5d-884b-77f74ad6bd19.png)
+### 6.12. PP.PRB.01
+![image](https://user-images.githubusercontent.com/99659331/233683229-e56f6226-af98-4101-a36e-bf2050784613.png)
