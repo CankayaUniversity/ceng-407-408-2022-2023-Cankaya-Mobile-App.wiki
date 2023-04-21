@@ -105,9 +105,13 @@ Initial Step-By-Step Description:
 ### 3.2.3. Profile Page Use Case
 Use Case: 
 * Access to the Personal data
-* Access to Fee information
 * Access to the HES Code
-* Access to Course data - Transcript
+* Access to the Transcript
+* Access to the Taken Courses
+* Access to Fee information
+* Access to Course schedule
+* Access to official records
+* Access to the Proficiency results
 
 
 Diagram:
@@ -116,13 +120,13 @@ Diagram:
 
 Brief Description:
 
-In the Profile Page section, users can access personal information, the courses they are registered for, and data related to these courses. It functions like a Cankaya University Student Information System.
+In the Profile Page section, users can access personal information, the courses they are registered for, and data related to these courses. It functions like Cankaya University Student Information System.
 
 Initial Step-By-Step Description:
 
 1.	Users access the Profile Page.
 2.	Users can view their personal information.
-3.	Users can view Taken Courses, Course Schedule, Official Records, Proficiency Results.
+3.	Users can view HES Code information, Fee information, Taken Courses, Course Schedule, Transcript, Official Records, Proficiency Results.
 
 ### 3.2.4. Profile Management Use Case
 Use Case: 
