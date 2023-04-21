@@ -19,7 +19,7 @@ This document encapsulates the test plan of the use cases, test design specifica
 ## 2. FEATURES TO BE TESTED
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 ### 2.1. Login Page (LP)
-
+This part includes test cases and test plan of Login Page. On the login page, there are two text entries where users enter their e-mail and passwords, a login button and a link that leads to the IT department in case the student has a problem.
 ### 2.2. Home Page (HP)
 This part includes test cases and test plan of Home Page. Home Page includes all the information displayed in Cankaya University website.
 ### 2.3. Announcement Page (AP)
