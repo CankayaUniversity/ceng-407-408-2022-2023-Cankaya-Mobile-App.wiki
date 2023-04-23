@@ -40,7 +40,25 @@ This part includes test cases and test plan of Profile Page. This page includes 
 ## 5. TEST DESIGN SPECIFICATIONS
 ### 5.1. Login Page (LP)
 ### 5.1.1. Subfeatures to be tested
+### 5.1.1.1 Login Button (LP.LB)
+When user enters her/his mail and password and presses the login button, the application is directed to the admin or student pages according to the entered mail.
+### 5.1.1.2 Forget Password Button (LP.FPB)
+After the user enter an email and clicks this button, a password reset link will be sent to the email. 
+### 5.1.1.3 Request Support Button (LP.RSB)
+Clicking this button takes the user to the required support page.
 ### 5.1.2. Test Cases
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| LP.LB.01 | 3.3.1 | H | If the user presses the login button after entering the mail and password, they will be directed to the student or lecturer screen according to the entered email. |
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| LP.FPB.01 | 3.3.1 | M | Since all the pages in the Profile Page contains personal information about the user, database connection and the accuracy of the information should be checked. |
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| PP.RSB.01 | 3.3.1 | L | Clicking this button takes the user to the requested support page. |
+
 ### 5.2. Home Page (HP)
 ### 5.2.1. Subfeatures to be tested
 ### 5.2.2. Test Cases
