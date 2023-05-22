@@ -40,24 +40,27 @@ This part includes test cases and test plan of Profile Page. This page includes 
 ## 5. TEST DESIGN SPECIFICATIONS
 ### 5.1. Login Page (LP)
 ### 5.1.1. Subfeatures to be tested
-### 5.1.1.1 Login Button (LP.LB)
+### 5.1.1.1 E-mail and Password Inputs (LP.EPI)
+There are 2 text inputs where only the people written to the school's database are approved. One of them e-mail, another is password.
+
+### 5.1.1.2 Login Button (LP.LB)
 When user enters her/his mail and password and presses the login button, the application is directed to the admin or student pages according to the entered mail.
-### 5.1.1.2 Forget Password Button (LP.FPB)
-After the user enter an email and clicks this button, a password reset link will be sent to the email. 
+
 ### 5.1.1.3 Request Support Button (LP.RSB)
 Clicking this button takes the user to the required support page.
 ### 5.1.2. Test Cases
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| LP.EPI.01 | 3.3.1 | M | There are 2 text inputs where only the people written to the school's database are approved. One of them e-mail, another is password. |
+
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
 | LP.LB.01 | 3.3.1 | H | If the user presses the login button after entering the mail and password, they will be directed to the student or lecturer screen according to the entered email. |
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| LP.FPB.01 | 3.3.1 | M | Since all the pages in the Profile Page contains personal information about the user, database connection and the accuracy of the information should be checked. |
-
-| TC ID | Requirement | Priority | Scenario Description |
-|---|---|---|---|
-| PP.RSB.01 | 3.3.1 | L | Clicking this button takes the user to the requested support page. |
+| LP.RSB.01 | 3.3.1 | L | Clicking this button takes the user to the requested support page. |
 
 ### 5.2. Home Page (HP)
 ### 5.2.1. Subfeatures to be tested
@@ -146,27 +149,36 @@ Student's proficiency results will be displayed when this button is clicked from
 ### 5.6.1. Subfeatures to be tested
 ### 5.6.2. Test Cases
 ## 6. DETAILED TEST CASES
-### 6.1. PP.DC.01
+### 6.1. LP.EPI.01
+![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/dd64fa63-1114-4da2-b42d-5df22b4faebb)
+### 6.2. LP.LB.01
+![2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/11f7a668-52a8-43b9-b77e-ad2a03017a32)
+### 6.3. LP.RSB.01
+![3](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/c293450b-b119-427f-93d5-c066ec911309)
+
+-----------x-----------
+
+### 6.4. PP.DC.01
 ![image](https://user-images.githubusercontent.com/99659331/233666974-3cbf510e-0249-4c73-b16f-fa66b0feaae0.png)
-### 6.2. PP.DDL.01
+### 6.5. PP.DDL.01
 ![image](https://user-images.githubusercontent.com/99659331/233674379-82ccfde1-0f8c-46a0-a892-3effc14124b5.png)
-### 6.3. PP.DDL.02
+### 6.6. PP.DDL.02
 ![image](https://user-images.githubusercontent.com/99659331/233675746-54e2f71a-1d53-4717-9076-34f909bf44e7.png)
-### 6.4. PP.HPB.01
+### 6.7. PP.HPB.01
 ![image](https://user-images.githubusercontent.com/99659331/233677795-7000bf2b-37db-49e2-bc9f-d8546c607a8e.png)
-### 6.5. PP.HPB.02
+### 6.8. PP.HPB.02
 ![image](https://user-images.githubusercontent.com/99659331/233677234-6a3f27e6-f78a-457e-8a0e-cf5eec7a56bd.png)
-### 6.6. PP.HCB.01
+### 6.9. PP.HCB.01
 ![image](https://user-images.githubusercontent.com/99659331/233681674-92796f75-57fe-41c9-a539-596b51f5d36d.png)
-### 6.7. PP.TB.01
+### 6.10. PP.TB.01
 ![image](https://user-images.githubusercontent.com/99659331/233681973-f40de5e3-91c9-429a-b551-50b4782efc8e.png)
-### 6.8. PP.TCB.01
+### 6.11. PP.TCB.01
 ![image](https://user-images.githubusercontent.com/99659331/233684922-293b68cc-be3c-44ef-abff-77582f901e8d.png)
-### 6.9. PP.FIB.01
+### 6.12. PP.FIB.01
 ![image](https://user-images.githubusercontent.com/99659331/233684637-c823beb8-46f0-4db8-8271-6629e830e4c5.png)
-### 6.10. PP.CSB.01
+### 6.13. PP.CSB.01
 ![image](https://user-images.githubusercontent.com/99659331/233683893-91785c2a-201c-474c-952a-87d0a0640779.png)
-### 6.11. PP.ORB.01
+### 6.14. PP.ORB.01
 ![image](https://user-images.githubusercontent.com/99659331/233683530-745966c6-76ff-4f5d-884b-77f74ad6bd19.png)
-### 6.12. PP.PRB.01
+### 6.15. PP.PRB.01
 ![image](https://user-images.githubusercontent.com/99659331/233683229-e56f6226-af98-4101-a36e-bf2050784613.png)
