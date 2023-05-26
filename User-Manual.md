@@ -33,4 +33,16 @@ The camera will open when lecturers select "Camera" button.
 The student's personal information will be displayed on this page.
 ## Profile Page For Lecturers
 The lecturer's personal information will be displayed on this page.
+## Survey Page For Students
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/MainSurvey.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/MainSurveyList.jpg)
+# Course Survey(First Survey Option)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey1-1.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey1-2.jpg)
+# Lecturer Survey(Second Survey Option)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey2-1.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey2-2.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey2-3.jpg)
+# University Survey(Third Survey Option)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey3.jpg)
 ## Survey Page For Lecturers
