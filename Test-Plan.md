@@ -25,6 +25,7 @@ This part includes test cases and test plan of Home Page. Home Page includes all
 ### 2.3. Announcement Page (AP)
 This part includes test cases and test plan of Announcement Page. This page includes all the information displayed in Cankaya University website's Announcement page.
 ### 2.4. QR Page (QP)
+This page has different scenarios for two users. When Lecturer logs in, he will see 3 buttons on this page. TakeAttedance button, ViewAttendance button and camera. When the student logs in, he can only open the camera and scan the QR.
 ### 2.5. Profile Page (PP)
 This part includes test cases and test plan of Profile Page. This page includes user's personal information, which is almost the same as the information displayed in SQL.
 ### 2.6. Survey Page (SP)
