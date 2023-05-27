@@ -71,7 +71,9 @@ Clicking this button takes the user to the required support page.
 ### 5.3.2. Test Cases
 ### 5.4. QR Page (QP)
 ### 5.4.1. QR Page TakeA Button ( QRT Button)
+    That button need for lecturer.Can create a new QR for students.Then the students scanned the QR and Participates in attendance.
 ## 5.4.1.2 QR Page ViewA Button ( QRV Button) 
+    That Button need for lecturer.If the want to see attendance results ıt can be click that button and sees the all results.
 ### 5.4.2.
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
