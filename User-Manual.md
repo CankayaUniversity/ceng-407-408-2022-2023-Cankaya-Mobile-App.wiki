@@ -18,11 +18,15 @@ This page displays the announcements posted on Çankaya University's website.
 
 When students click on the QR page from the menu, the camera will open directly.
 ## QR Page For Lecturers
-![QRPageForLecturer](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/07c30e90-cef9-44c1-b39c-10608b3a04a0)
+![qrpageforleccturer](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/7df6e58f-00a0-40d8-91af-86daa2facab2)
 
 When the lecturers click on the QR button, they will see this page consisting of 3 buttons. If they want to take attendance, they will click "Take Attendance", if they want to access past attendance information, they will click "View Attendance" button, if they want to scan a QR Code for our QR Bus feature, they will click the "Camera" button.
 ## Take Attendance Page For Lecturers
+![takea](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/b6674268-09e4-4fe5-bc3e-3c2fc77f1438)
+
 ## View Attendance Page For Lecturers
+![viewa](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/4ab8eab0-6aa0-4f18-b645-e3b125a36015)
+
 ## Camera Page For Lecturers
 ![QRCamera2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/0046c18e-3f5a-4bcd-8ce9-7f0adf0209ea)
 
@@ -33,9 +37,9 @@ The camera will open when lecturers select "Camera" button.
 The student's personal information will be displayed on this page.
 ## Profile Page For Lecturers
 The lecturer's personal information will be displayed on this page.
-## Survey Page For Students
-![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/MainSurvey.jpg)
-![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/MainSurveyList.jpg)
+## Survey Page For Lecturers
+![survey](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/71073272-95b3-4a81-9e77-e1fa93d301a1)
+![survey2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/13175593-e5db-4b68-bf00-1b9b134176fc)
 # Course Survey(First Survey Option)
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey1-1.jpg)
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey1-2.jpg)
@@ -45,4 +49,4 @@ The lecturer's personal information will be displayed on this page.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey2-3.jpg)
 # University Survey(Third Survey Option)
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/UserManual/Survey3.jpg)
-## Survey Page For Lecturers
+## Survey Page For Students
