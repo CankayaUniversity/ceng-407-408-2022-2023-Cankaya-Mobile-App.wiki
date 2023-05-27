@@ -70,8 +70,17 @@ Clicking this button takes the user to the required support page.
 ### 5.3.1. Subfeatures to be tested
 ### 5.3.2. Test Cases
 ### 5.4. QR Page (QP)
-### 5.4.1. Subfeatures to be tested
-### 5.4.2. Test Cases
+### 5.4.1. QR Page TakeA Button ( QRT Button)
+## 5.4.1.2 QR Page ViewA Button ( QRV Button) 
+### 5.4.2.
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| QP.QRT.01 | 3.2.3 | H | If the lecturer click that button,create an unique QR codes. |
+### 5.4.2.1
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| QP.QRV | 3.3.1 | H |If the Lecturer click that button,It can see the attendance results.|
+
 ### 5.5. Profile Page (PP)
 ### 5.5.1. Subfeatures to be tested
 ### 5.5.1.1. Database Connection (PP.DC)
