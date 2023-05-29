@@ -163,9 +163,9 @@ Student's proficiency results will be displayed when this button is clicked from
 ### 5.6.1.1. Survey Dropdown List(SP.SDL)
 A dropdown list of surveys available to choose. List has three survey options to choose. These options are: Course Survey, Lecturer Survey and University Survey.
 ### 5.6.1.1. Choose Survey Button(SP.CSB)
-Button to navigate user to the chosen survey page.
+Button to navigate user to the chosen survey page from dropdown list.
 ### 5.6.1.2. Submit Survey Button(SP.SSB)
-Button to submit survey data.
+Button to submit filled survey data.
 ### 5.6.2. Test Cases
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
