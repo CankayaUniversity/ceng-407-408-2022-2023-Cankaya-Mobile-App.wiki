@@ -29,6 +29,7 @@ This page has different scenarios for two users. When Lecturer logs in, he will 
 ### 2.5. Profile Page (PP)
 This part includes test cases and test plan of Profile Page. This page includes user's personal information, which is almost the same as the information displayed in SQL.
 ### 2.6. Survey Page (SP)
+This part includes test cases and test plan of Survey Page. This page includes three different survey options; similar to the SQL surveys and end-of-exam surveys.
 ## 3. ITEM PASS/FAIL CRITERIA
 ### 3.1. Exit Criteria
 * 100% of the test cases are executed
@@ -159,7 +160,25 @@ Student's proficiency results will be displayed when this button is clicked from
 
 ### 5.6. Survey Page (SP) 
 ### 5.6.1. Subfeatures to be tested
+### 5.6.1.1. Survey Dropdown List(SP.SDL)
+A dropdown list of surveys available to choose. List has three survey options to choose. These options are: Course Survey, Lecturer Survey and University Survey.
+### 5.6.1.1. Choose Survey Button(SP.CSB)
+Button to navigate user to the chosen survey page.
+### 5.6.1.2. Submit Survey Button(SP.SSB)
+Button to submit survey data.
 ### 5.6.2. Test Cases
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| SP.SDL.01 | 3.3.1 | M | When the user reaches the survey section, surveys are displayed in the form of a dropdown list.  |
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| SP.CSB.01 | 3.3.1 | M | After choosing survey from dropdown list user have to use that button to navigate to the chosen survey page. |
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| SP.SSB.01 | 3.3.1 | H | After filling out all the questions in the survey, the survey completion process is finalized by clicking the submit button, and the data is saved. |
+
 ## 6. DETAILED TEST CASES
 ### 6.1. LP.EPI.01
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/dd64fa63-1114-4da2-b42d-5df22b4faebb)
