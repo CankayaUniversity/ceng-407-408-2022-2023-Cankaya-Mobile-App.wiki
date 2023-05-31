@@ -22,10 +22,10 @@ When students click on the QR page from the menu, the camera will open directly.
 
 When the lecturers click on the QR button, they will see this page consisting of 3 buttons. If they want to take attendance, they will click "Take Attendance", if they want to access past attendance information, they will click "View Attendance" button, if they want to scan a QR Code for our QR Bus feature, they will click the "Camera" button.
 ## Take Attendance Page For Lecturers
-![takea](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/b6674268-09e4-4fe5-bc3e-3c2fc77f1438)
+![takea](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/f374708a-6ec6-4bf5-bb88-b2ef46a3b218)
 
 ## View Attendance Page For Lecturers
-![viewa](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/4ab8eab0-6aa0-4f18-b645-e3b125a36015)
+![viewa](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/5e7f34f7-87f7-492b-bc02-72d64cd4a748)
 
 ## Camera Page For Lecturers
 ![QRCamera2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/0046c18e-3f5a-4bcd-8ce9-7f0adf0209ea)
