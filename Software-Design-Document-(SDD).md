@@ -93,12 +93,12 @@ On this page, announcements about the school can be viewed. It will be the same 
 When the QR button is pressed, three options will be presented to the lecturer. 
 
 ### 2.2.5. Take Attendance Page (Available for only lecturer)
-![takea](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/b6674268-09e4-4fe5-bc3e-3c2fc77f1438)
+![takea](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/0237b8c3-d066-47f4-98a6-ea99b7a71dac)
 
 Lecturer will see this page if he chooses "Attendance" from the options that appear when he/she clicks on the QR Button. After selecting the course he/she wants to take action from the drop down list, he/she will click on one of the "Create" or "View Attendance" buttons at the bottom. If the Lecturer clicks "Create", the application will generate a QR code and the lecturer will be presented with sharing options. When the "View Attendance" option is clicked, the attendance history of the selected course will be displayed and sharing options will be presented again.
 
 ### 2.2.6. View Attendance Page (Available for only lecturer)
-![viewa](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/4ab8eab0-6aa0-4f18-b645-e3b125a36015)
+![viewa](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/8638c0bd-85e9-482f-85f7-63c5d5026e0f)
 
 ### 2.2.7. Camera Page
 ![QRCamera2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/0046c18e-3f5a-4bcd-8ce9-7f0adf0209ea)
