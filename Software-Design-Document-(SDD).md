@@ -92,33 +92,29 @@ On this page, announcements about the school can be viewed. It will be the same 
 
 When the QR button is pressed, three options will be presented to the lecturer. 
 
-### 2.2.5. QR Scan Page
-![QRCamera2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/17485a3b-172a-4301-ad83-f6b038f7fc38)
-
-If the lecturer clicks on Camera option, this page will open. If the student clicks on the QR Button, they will be directed to this page directly.
-### 2.2.6. Take Attendance Page (Available for only lecturer)
+### 2.2.5. Take Attendance Page (Available for only lecturer)
 ![takea](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/b6674268-09e4-4fe5-bc3e-3c2fc77f1438)
 
 Lecturer will see this page if he chooses "Attendance" from the options that appear when he/she clicks on the QR Button. After selecting the course he/she wants to take action from the drop down list, he/she will click on one of the "Create" or "View Attendance" buttons at the bottom. If the Lecturer clicks "Create", the application will generate a QR code and the lecturer will be presented with sharing options. When the "View Attendance" option is clicked, the attendance history of the selected course will be displayed and sharing options will be presented again.
 
-### 2.2.7. View Attendance Page (Available for only lecturer)
+### 2.2.6. View Attendance Page (Available for only lecturer)
 ![viewa](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/4ab8eab0-6aa0-4f18-b645-e3b125a36015)
 
-### 2.2.8. Camera Page
+### 2.2.7. Camera Page
 ![QRCamera2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/0046c18e-3f5a-4bcd-8ce9-7f0adf0209ea)
-### 2.2.9. Profile Page
+### 2.2.8. Profile Page
 ![ProfilePageStudent](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/097ca376-1841-4178-9b61-2d9c8fb00261)
 
 This page will contain the user's personal information.
-### 2.2.10. Survey Page (For Students)
+### 2.2.9. Survey Page (For Students)
 
-### 2.2.10.1 Course Survey(First Survey Option)
+### 2.2.9.1 Course Survey(First Survey Option)
 
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/5668c540-05d3-48b6-891b-27cbe5068393)
 
 ![2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/daf37bd2-8b60-470a-9b01-68647f7286eb)
 
-### 2.2.10.2 Lecturer Survey(Second Survey Option)
+### 2.2.9.2 Lecturer Survey(Second Survey Option)
 
 ![11](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/fae852ec-d528-440c-b4ed-2063fe0e2343)
 
@@ -126,17 +122,17 @@ This page will contain the user's personal information.
 
 ![33](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/71377349-ec35-4001-a215-6a4aebf21fc2)
 
-### 2.2.10.3 University Survey(Third Survey Option)
+### 2.2.9.3 University Survey(Third Survey Option)
 
 ![333](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/34d3a8a3-ec66-46bf-abee-40fb79d164b0)
 
 The Survey options will only be available for students when the lecturer activates it. When they can view it, they will need to fill out the questionnaires provided.
 
-### 2.2.11 Survey Page (Available for only lecturer)
+### 2.2.10 Survey Page (Available for only lecturer)
 ![image](https://user-images.githubusercontent.com/99659331/210653130-5d45ec2b-46f8-4161-a0aa-5d5425c55420.png)
 
 Clicking the Survey option for Lecturer will open two options. If the "Result" option is clicked, the results of the surveys will be displayed and there will be an option to share.
-### 2.2.12. Create Survey Page
+### 2.2.11. Create Survey Page
 ![image](https://user-images.githubusercontent.com/99659331/210654331-fd0fa483-0108-4dab-8124-f1f20a1a8a8c.png)
 
 If the "Create" option is clicked from the two options that appear when the Survey button is pressed, this page will open. After the lecturer selects the survey he/she wants to create, prepares the survey on the template that will appear, and clicks on the create button, the survey will be created and shared.
