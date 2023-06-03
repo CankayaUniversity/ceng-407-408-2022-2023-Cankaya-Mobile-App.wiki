@@ -27,6 +27,8 @@ When the lecturers click on the QR button, they will see this page consisting of
 ## View Attendance Page For Lecturers
 ![viewa](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/5e7f34f7-87f7-492b-bc02-72d64cd4a748)
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/c8912487-16af-4cee-9ea6-2ccb0c23e4a9)
+
 ## Camera Page For Lecturers
 ![QRCamera2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/0046c18e-3f5a-4bcd-8ce9-7f0adf0209ea)
 
