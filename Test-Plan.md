@@ -159,12 +159,25 @@ Button to access the page displaying the survey results.
 ![2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/11f7a668-52a8-43b9-b77e-ad2a03017a32)
 ### 6.3. LP.RSB.01
 ![3](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/c293450b-b119-427f-93d5-c066ec911309)
-
------------x-----------
-
-### 6.4. PP.DC.01
+### 6.4. LQP.TAB.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/f4e202d0-1828-42ff-b43b-ee1ff5ecb2c3)
+### 6.5. LQP.DDL.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/3bcf2dec-017d-4025-8d1a-4385f097ce4f)
+### 6.6. LQP.DDL.02
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/39ef2a56-712c-4ab9-a73a-0663fdbcb249)
+### 6.7. LQP.CQB.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/40024290-5b3e-45ab-8ff2-15cf503af26e)
+### 6.8. LQP.VAB.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/58d040e6-a04d-4783-a9b1-c6c62e6a08d6)
+### 6.9. LQP.AL.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/9a3d41f3-a749-4504-a606-8caad2997752)
+### 6.10. LQP.CB.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/f0a1d6a6-2257-40ad-8ff1-9acde1c985eb)
+### 6.11. SQP.CB.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/c99d5cb4-99ee-459c-8501-5e88f44b437a)
+### 6.12. PP.DC.01
 ![image](https://user-images.githubusercontent.com/99659331/233666974-3cbf510e-0249-4c73-b16f-fa66b0feaae0.png)
-### 6.5. SP.SSB.01
+### 6.13. SP.SSB.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DTestCaseSurvey1.JPG)
-### 6.6. SP.SRB.01
+### 6.14. SP.SRB.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DTestCaseSurvey2.JPG)
