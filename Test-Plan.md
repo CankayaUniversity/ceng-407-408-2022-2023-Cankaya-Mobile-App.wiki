@@ -16,7 +16,8 @@ This document encapsulates the test plan of the use cases, test design specifica
 |LQP|Lecturer QR Page|
 |SQP|Student QR Page|
 |PP|Profile Page|
-|SP|Survey Page|
+|LSP|Lecturer Survey Page|
+|SSP|Student Survey Page|
 ## 2. FEATURES TO BE TESTED
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 ### 2.1. Login Page (LP)
@@ -125,32 +126,37 @@ Profile Page shows personal information about user. Therefore, it should be test
 |---|---|---|---|
 | PP.DC.01 | 3.3.1 | H | Since all the pages in the Profile Page contains personal information about the user, database connection and the accuracy of the information should be checked. |
 
-### 5.4. Survey Page (SP) 
+### 5.4. Lecturer Survey Page (LSP)
 ### 5.4.1. Subfeatures to be tested
-### 5.4.1.1. Survey Dropdown List(SP.SDL)
-A dropdown list of surveys available to choose. List has three survey options to choose. These options are: Course Survey, Lecturer Survey and University Survey.
-### 5.4.1.2. Choose Survey Button(SP.CSB)
-Button to navigate user to the chosen survey page from dropdown list.
-### 5.4.1.3. Submit Survey Button(SP.SSB)
-Button to submit filled survey data.
-### 5.4.1.4. Survey Results Button(SP.SRB)
+### 5.4.1.1. Survey Results Button(LSP.SRB)
 Button to access the page displaying the survey results.
+
 ### 5.4.2. Test Cases
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| SP.SDL.01 | 3.3.1 | M | When the user reaches the survey section, surveys are displayed in the form of a dropdown list.  |
+| LSP.SRB.01 | 3.3.1 | H | After clicking the Result button, the instructor can access the survey results. |
+
+### 5.5. Student Survey Page (SSP)
+### 5.5.1. Subfeatures to be tested
+### 5.5.1.1. Survey Dropdown List(SSP.SDL)
+A dropdown list of surveys available to choose. List has three survey options to choose. These options are: Course Survey, Lecturer Survey and University Survey.
+### 5.5.1.2. Choose Survey Button(SSP.CSB)
+Button to navigate user to the chosen survey page from dropdown list.
+### 5.5.1.3. Submit Survey Button(SSP.SSB)
+Button to submit filled survey data.
+
+### 5.5.2. Test Cases
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| SSP.SDL.01 | 3.3.1 | M | When the user reaches the survey section, surveys are displayed in the form of a dropdown list.  |
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| SP.CSB.01 | 3.3.1 | M | After choosing survey from dropdown list user have to use that button to navigate to the chosen survey page. |
+| SSP.CSB.01 | 3.3.1 | M | After choosing survey from dropdown list user have to use that button to navigate to the chosen survey page. |
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
-| SP.SSB.01 | 3.3.1 | H | After filling out all the questions in the survey, the survey completion process is finalized by clicking the submit button, and the data is saved. |
-
-| TC ID | Requirement | Priority | Scenario Description |
-|---|---|---|---|
-| SP.SRB.01 | 3.3.1 | H | After clicking the Result button, the instructor can access the survey results. |
+| SSP.SSB.01 | 3.3.1 | H | After filling out all the questions in the survey, the survey completion process is finalized by clicking the submit button, and the data is saved. |
 
 ## 6. DETAILED TEST CASES
 ### 6.1. LP.EPI.01
