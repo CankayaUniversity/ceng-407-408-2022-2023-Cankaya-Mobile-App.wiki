@@ -183,7 +183,11 @@ Button to submit filled survey data.
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/99659331/c99d5cb4-99ee-459c-8501-5e88f44b437a)
 ### 6.12. PP.DC.01
 ![image](https://user-images.githubusercontent.com/99659331/233666974-3cbf510e-0249-4c73-b16f-fa66b0feaae0.png)
-### 6.13. SP.SSB.01
-![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DTestCaseSurvey1.JPG)
-### 6.14. SP.SRB.01
-![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DTestCaseSurvey2.JPG)
+### 6.13. SSP.SDL.01
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DetailedTC_Survey1.JPG)
+### 6.14. SSP.CSB.01
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DetailedTC_Survey2.JPG)
+### 6.15. SSP.SSB.01
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DetailedTC_Survey3.JPG)
+### 6.16. LSP.SRB.01
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DetailedTC_Survey4.JPG)
