@@ -129,10 +129,12 @@ Profile Page shows personal information about user. Therefore, it should be test
 ### 5.4.1. Subfeatures to be tested
 ### 5.4.1.1. Survey Dropdown List(SP.SDL)
 A dropdown list of surveys available to choose. List has three survey options to choose. These options are: Course Survey, Lecturer Survey and University Survey.
-### 5.4.1.1. Choose Survey Button(SP.CSB)
+### 5.4.1.2. Choose Survey Button(SP.CSB)
 Button to navigate user to the chosen survey page from dropdown list.
-### 5.4.1.2. Submit Survey Button(SP.SSB)
+### 5.4.1.3. Submit Survey Button(SP.SSB)
 Button to submit filled survey data.
+### 5.4.1.4. Survey Results Button(SP.SRB)
+Button to access the page displaying the survey results.
 ### 5.4.2. Test Cases
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
@@ -146,6 +148,10 @@ Button to submit filled survey data.
 |---|---|---|---|
 | SP.SSB.01 | 3.3.1 | H | After filling out all the questions in the survey, the survey completion process is finalized by clicking the submit button, and the data is saved. |
 
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| SP.SRB.01 | 3.3.1 | H | After clicking the Result button, the instructor can access the survey results. |
+
 ## 6. DETAILED TEST CASES
 ### 6.1. LP.EPI.01
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/dd64fa63-1114-4da2-b42d-5df22b4faebb)
@@ -158,3 +164,7 @@ Button to submit filled survey data.
 
 ### 6.4. PP.DC.01
 ![image](https://user-images.githubusercontent.com/99659331/233666974-3cbf510e-0249-4c73-b16f-fa66b0feaae0.png)
+### 6.5. SP.SSB.01
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DTestCaseSurvey1.JPG)
+### 6.6. SP.SRB.01
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DTestCaseSurvey2.JPG)
