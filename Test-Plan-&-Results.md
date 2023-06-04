@@ -111,41 +111,41 @@ This button directly opens the camera to scan a QR Code.
 ### 5.3.1. Subfeatures to be Tested
 ### 5.3.1.1. Camera Button (SQP.CB)
 This button directly opens the camera to scan a QR Code.
-### Test Cases
+### 5.3.2. Test Cases
 
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
 | SQP.CB.01 | 3.3.1 | M |When the button is pressed, camera should open.|
 
-### 5.3. Profile Page (PP)
-### 5.3.1. Subfeatures to be tested
-### 5.3.1.1. Database Connection (PP.DC)
+### 5.4. Profile Page (PP)
+### 5.4.1. Subfeatures to be tested
+### 5.4.1.1. Database Connection (PP.DC)
 Profile Page shows personal information about user. Therefore, it should be tested whether it has a connection with the database.
-### 5.3.2. Test Cases
+### 5.4.2. Test Cases
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
 | PP.DC.01 | 3.3.1 | H | Since all the pages in the Profile Page contains personal information about the user, database connection and the accuracy of the information should be checked. |
 
-### 5.4. Lecturer Survey Page (LSP)
-### 5.4.1. Subfeatures to be tested
-### 5.4.1.1. Survey Results Button(LSP.SRB)
+### 5.5. Lecturer Survey Page (LSP)
+### 5.5.1. Subfeatures to be tested
+### 5.5.1.1. Survey Results Button(LSP.SRB)
 Button to access the page displaying the survey results.
 
-### 5.4.2. Test Cases
+### 5.5.2. Test Cases
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
 | LSP.SRB.01 | 3.3.1 | H | After clicking the Result button, the instructor can access the survey results. |
 
-### 5.5. Student Survey Page (SSP)
-### 5.5.1. Subfeatures to be tested
-### 5.5.1.1. Survey Dropdown List(SSP.SDL)
+### 5.6. Student Survey Page (SSP)
+### 5.6.1. Subfeatures to be tested
+### 5.6.1.1. Survey Dropdown List(SSP.SDL)
 A dropdown list of surveys available to choose. List has three survey options to choose. These options are: Course Survey, Lecturer Survey and University Survey.
-### 5.5.1.2. Choose Survey Button(SSP.CSB)
+### 5.6.1.2. Choose Survey Button(SSP.CSB)
 Button to navigate user to the chosen survey page from dropdown list.
-### 5.5.1.3. Submit Survey Button(SSP.SSB)
+### 5.6.1.3. Submit Survey Button(SSP.SSB)
 Button to submit filled survey data.
 
-### 5.5.2. Test Cases
+### 5.6.2. Test Cases
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
 | SSP.SDL.01 | 3.3.1 | M | When the user reaches the survey section, surveys are displayed in the form of a dropdown list.  |
@@ -194,8 +194,33 @@ Button to submit filled survey data.
 
 ## 7. Test Results
 ### 7.1. Individual Test Results
+
 | TC ID | Priority | Date Run| Run By | Result | Explanation |
 |---|---|---|---|---|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  ||  |  |  |  |  |
+| LP.EPI.01 | M |  |  |  |
+| LP.LB.01 | H |  |  |  |
+| LP.RSB.01 | L |  |  |  |
+| LQP.TAB.01 | H |  |  |  |
+| LQP.DDL.01 | H |  |  |  |
+| LQP.DDL.02 | H |  |  |  |
+| LQP.CQB.01 | H |  |  |  |
+| LQP.VAB.01 | H |  |  |  |
+| LQP.AL.01 | H |  |  |  |
+| LQP.CB.01 | M |  |  |  |
+| SQP.CB.01 | M |  |  |  |
+| PP.DC.01 | H |  |  |  |
+| SSP.SDL.01 | H |  |  |  |
+| SSP.CSB.01 | M |  |  |  |
+| SSP.SSB.01 | M |  |  |  |
+| LSP.SRB.01 | H |  |  |  |
+
+### 7.2. Summary of Test Results
+
+| Priority | Number of TCs | Exectued | Passed |
+|---|---|---|---|
+| High | 10 |  |  |
+| Medium | 5 |  |  |
+| Low | 1 |  |  |
+
+### 7.3. Known Problems
+### 7.4. Conclusion
