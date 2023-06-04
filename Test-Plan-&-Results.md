@@ -191,3 +191,11 @@ Button to submit filled survey data.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DetailedTC_Survey3.JPG)
 ### 6.16. LSP.SRB.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DetailedTC_Survey4.JPG)
+
+## 7. Test Results
+### 7.1. Individual Test Results
+| TC ID | Priority | Date Run| Run By | Result | Explanation |
+|---|---|---|---|---|---|
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  ||  |  |  |  |  |
