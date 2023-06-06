@@ -151,6 +151,8 @@ Clicking the Survey option for Lecturer will open two options. If the "Result" o
 ![image](https://user-images.githubusercontent.com/99659331/210654331-fd0fa483-0108-4dab-8124-f1f20a1a8a8c.png)
 
 If the "Create" option is clicked from the two options that appear when the Survey button is pressed, this page will open. After the lecturer selects the survey he/she wants to create, prepares the survey on the template that will appear, and clicks on the create button, the survey will be created and shared.
+### 2.2.13. Result Survey Page
+
 # 3. USE CASE REALIZATIONS
 ***
 **CankayaMobileApp Project**
