@@ -77,44 +77,59 @@ _Figure 1 Class Diagram of CankayaMobileApp_
 ### 2.2.1. Login Page 
 ![LoginPage](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/f615790c-9387-487c-9e72-0a41112aece5)
 
-When the mobile application is opened for the first time, this screen will appear for both the student and the lecturer. When they write their school e-mail accounts, a confirmation code will be sent to this e-mail address. If authentication is provided when they enter this code, the registration process will be completed. This screen will not be encountered again. If an error is detected in the mail address or code, a warning message will be sent.
-### 2.2.2. Home Page
+When the mobile application is opened for the first time, this screen will be opened to both the student and the instructor. If the user is logging in from the device for the first time, an activation e-mail will be sent to this e-mail address after typing the previously created e-mail account and passwords registered in the database and clicking the Login button. When they enter the link in this e-mail, the e-mail becomes active and then the identity of the device is mapped to the e-mail. Thus, the user will only log in with the device they first logged into. If an error is detected in the mail address or code, a warning message is sent.
+### 2.2.2. Activation Page 
+We write the information while logging into the application. If the user is in the database and has never logged in before, the activation link is on that mail. 
+
+![Simulator Screenshot - iPhone 14 Pro Max - 2023-06-06 at 18 26 53](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/ed36fc18-bafb-481b-88ec-8d5b128efa04)
+
+![Simulator Screenshot - iPhone 14 Pro Max - 2023-06-06 at 18 23 18](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/239e59d5-cf07-4bac-b5db-d74aa79d926e)
+
+We click on the link in the mail, and we see the confirmation message.
+
+<img width="582" alt="Ekran Resmi 2023-06-06 18 24 01" src="https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/61eaeec2-6c27-45e0-acdd-ec3218e8e929">
+
+<img width="376" alt="Ekran Resmi 2023-06-06 18 24 25" src="https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/8aa0aad8-59d7-4da0-9bf3-be594b110d44">
+
+Then it redirects us to the home page so that the user can now enter the application.
+
+### 2.2.3. Home Page
 ![HomePage](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/6fc2e457-e74f-4a55-bee7-e7471daf0bf9)
 
 This screen will open to both the student and the lecturer each time the application is opened.
-### 2.2.3. Announcement Page
+### 2.2.4. Announcement Page
 ![AnnouncementPage](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/a88b30d2-041c-4367-b196-1c80e4b3cbb0)
 
 On this page, announcements about the school can be viewed. It will be the same for students and lecturers.
 
-### 2.2.4. QR Page for Lecturers
+### 2.2.5. QR Page for Lecturers
 ![qrpageforleccturer](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/7df6e58f-00a0-40d8-91af-86daa2facab2)
 
 When the QR button is pressed, three options will be presented to the lecturer. 
 
-### 2.2.5. Take Attendance Page (Available for only lecturer)
+### 2.2.6. Take Attendance Page (Available for only lecturer)
 ![takea](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/0237b8c3-d066-47f4-98a6-ea99b7a71dac)
 
 Lecturer will see this page if he chooses "Attendance" from the options that appear when he/she clicks on the QR Button. After selecting the course he/she wants to take action from the drop down list, he/she will click on one of the "Create" or "View Attendance" buttons at the bottom. If the Lecturer clicks "Create", the application will generate a QR code and the lecturer will be presented with sharing options. When the "View Attendance" option is clicked, the attendance history of the selected course will be displayed and sharing options will be presented again.
 
-### 2.2.6. View Attendance Page (Available for only lecturer)
+### 2.2.7. View Attendance Page (Available for only lecturer)
 ![viewa](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/8638c0bd-85e9-482f-85f7-63c5d5026e0f)
 
-### 2.2.7. Camera Page
+### 2.2.8. Camera Page
 ![QRCamera2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/0046c18e-3f5a-4bcd-8ce9-7f0adf0209ea)
-### 2.2.8. Profile Page
+### 2.2.9. Profile Page
 ![ProfilePageStudent](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/097ca376-1841-4178-9b61-2d9c8fb00261)
 
 This page will contain the user's personal information.
-### 2.2.9. Survey Page (For Students)
+### 2.2.10. Survey Page (For Students)
 
-### 2.2.9.1 Course Survey(First Survey Option)
+### 2.2.10.1 Course Survey(First Survey Option)
 
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/5668c540-05d3-48b6-891b-27cbe5068393)
 
 ![2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/daf37bd2-8b60-470a-9b01-68647f7286eb)
 
-### 2.2.9.2 Lecturer Survey(Second Survey Option)
+### 2.2.10.2 Lecturer Survey(Second Survey Option)
 
 ![11](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/fae852ec-d528-440c-b4ed-2063fe0e2343)
 
@@ -122,17 +137,17 @@ This page will contain the user's personal information.
 
 ![33](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/71377349-ec35-4001-a215-6a4aebf21fc2)
 
-### 2.2.9.3 University Survey(Third Survey Option)
+### 2.2.10.3 University Survey(Third Survey Option)
 
 ![333](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/34d3a8a3-ec66-46bf-abee-40fb79d164b0)
 
 The Survey options will only be available for students when the lecturer activates it. When they can view it, they will need to fill out the questionnaires provided.
 
-### 2.2.10 Survey Page (Available for only lecturer)
+### 2.2.11 Survey Page (Available for only lecturer)
 ![image](https://user-images.githubusercontent.com/99659331/210653130-5d45ec2b-46f8-4161-a0aa-5d5425c55420.png)
 
 Clicking the Survey option for Lecturer will open two options. If the "Result" option is clicked, the results of the surveys will be displayed and there will be an option to share.
-### 2.2.11. Create Survey Page
+### 2.2.12. Create Survey Page
 ![image](https://user-images.githubusercontent.com/99659331/210654331-fd0fa483-0108-4dab-8124-f1f20a1a8a8c.png)
 
 If the "Create" option is clicked from the two options that appear when the Survey button is pressed, this page will open. After the lecturer selects the survey he/she wants to create, prepares the survey on the template that will appear, and clicks on the create button, the survey will be created and shared.
