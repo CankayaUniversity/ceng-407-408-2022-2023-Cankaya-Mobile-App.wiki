@@ -144,14 +144,22 @@ This page will contain the user's personal information.
 The Survey options will only be available for students when the lecturer activates it. When they can view it, they will need to fill out the questionnaires provided.
 
 ### 2.2.11 Survey Page (Available for only lecturer)
-![image](https://user-images.githubusercontent.com/99659331/210653130-5d45ec2b-46f8-4161-a0aa-5d5425c55420.png)
+![lecturercreate](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/f16eac89-564e-4ee7-9a22-64c4b4a107cd)
+
+![LecturerSurvey](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/5cab96c2-3ca1-4c25-a9c1-fa19fe5d88e3)
+
 
 Clicking the Survey option for Lecturer will open two options. If the "Result" option is clicked, the results of the surveys will be displayed and there will be an option to share.
 ### 2.2.12. Create Survey Page
-![image](https://user-images.githubusercontent.com/99659331/210654331-fd0fa483-0108-4dab-8124-f1f20a1a8a8c.png)
+![SurveySelectionOptions](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/f64e1cb8-2684-4fbd-9bec-77197ee4669e)
+![SurveySelection](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/a121c2d0-ffa3-4314-8b03-1c441d4625f6)
+
 
 If the "Create" option is clicked from the two options that appear when the Survey button is pressed, this page will open. After the lecturer selects the survey he/she wants to create, prepares the survey on the template that will appear, and clicks on the create button, the survey will be created and shared.
 ### 2.2.13. Result Survey Page
+![Survey_result](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/6cd6fd2a-a10a-43da-9092-3dee7f00a4a7)
+![Survey_result2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/e2fe7480-4f26-4619-a13d-6f8871c044c2)
+
 
 # 3. USE CASE REALIZATIONS
 ***
