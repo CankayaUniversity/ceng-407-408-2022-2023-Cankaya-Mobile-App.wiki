@@ -39,23 +39,33 @@ The camera will open when lecturers select "Camera" button.
 The student's personal information will be displayed on this page.
 ## Profile Page For Lecturers
 The lecturer's personal information will be displayed on this page.
+
 ## Survey Page For Lecturers
-![survey](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/71073272-95b3-4a81-9e77-e1fa93d301a1)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/SurveyLecturer.JPG)
 
-![survey2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/13175593-e5db-4b68-bf00-1b9b134176fc)
+There are two buttons exclusive for lecturers:
+Create: Makes surveys accessible for students
+Results: Displays survey results from database.
 
-This page displays three survey options in dropdown list to choose.
+# Survey Results Page
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/SurveyResults0.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/SurveyResults.JPG)
+
+All survey responses are stored in the firestore and become visible to lecturers with the name as studentId_SurveyType.
+
+## Profile Page For Students
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/SurveyStudent.JPG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/SurveyStudentDDL.JPG)
+
+This page displays three survey options in dropdown list to choose and fill in by students.
 # Course Survey(First Survey Option)
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/5668c540-05d3-48b6-891b-27cbe5068393)
-
 ![2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/daf37bd2-8b60-470a-9b01-68647f7286eb)
 
 Course Survey is the first survey option that includes course content evaluation questions.
 # Lecturer Survey(Second Survey Option)
 ![11](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/fae852ec-d528-440c-b4ed-2063fe0e2343)
-
 ![22](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/08399abb-9883-4536-bcc3-c8d14e15a840)
-
 ![33](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/71377349-ec35-4001-a215-6a4aebf21fc2)
 
 
@@ -64,4 +74,3 @@ Lecturer Survey is the second survey option that includes questions about course
 ![333](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/34d3a8a3-ec66-46bf-abee-40fb79d164b0)
 
 University Survey is the third survey option that includes questions about Çankaya University. Similar to the surveys from the SQL system.
-## Survey Page For Students
