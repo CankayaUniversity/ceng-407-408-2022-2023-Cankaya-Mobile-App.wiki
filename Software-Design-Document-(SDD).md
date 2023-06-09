@@ -144,8 +144,6 @@ This page will contain the user's personal information.
 The Survey options will only be available for students when the lecturer activates it. When they can view it, they will need to fill out the questionnaires provided.
 
 ### 2.2.11 Survey Page (Available for only lecturer)
-![lecturercreate](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/f16eac89-564e-4ee7-9a22-64c4b4a107cd)
-
 ![LecturerSurvey](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/5cab96c2-3ca1-4c25-a9c1-fa19fe5d88e3)
 
 
