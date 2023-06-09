@@ -53,19 +53,22 @@ Results: Displays survey results from database.
 
 All survey responses are stored in the firestore and become visible to lecturers with the name as studentId_SurveyType.
 
-## Profile Page For Students
+## Survey Page For Students
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/SurveyStudent.JPG)
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/SurveyStudentDDL.JPG)
 
 This page displays three survey options in dropdown list to choose and fill in by students.
 # Course Survey(First Survey Option)
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/5668c540-05d3-48b6-891b-27cbe5068393)
+
 ![2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/daf37bd2-8b60-470a-9b01-68647f7286eb)
 
 Course Survey is the first survey option that includes course content evaluation questions.
 # Lecturer Survey(Second Survey Option)
 ![11](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/fae852ec-d528-440c-b4ed-2063fe0e2343)
+
 ![22](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/08399abb-9883-4536-bcc3-c8d14e15a840)
+
 ![33](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/71377349-ec35-4001-a215-6a4aebf21fc2)
 
 
