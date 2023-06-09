@@ -130,11 +130,17 @@ Profile Page shows personal information about user. Therefore, it should be test
 ### 5.5.1. Subfeatures to be tested
 ### 5.5.1.1. Survey Results Button(LSP.SRB)
 Button to access the page displaying the survey results.
+### 5.5.1.2 Create Button(LSP.CB)
+Button to make survey pages accessible for students to fill in.
 
 ### 5.5.2. Test Cases
 | TC ID | Requirement | Priority | Scenario Description |
 |---|---|---|---|
 | LSP.SRB.01 | 3.3.1 | H | After clicking the Result button, the instructor can access the survey results. |
+
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| LSP.CB.01 | 3.3.1 | H | After clicking the Create button, students can access the three survey pages. |
 
 ### 5.6. Student Survey Page (SSP)
 ### 5.6.1. Subfeatures to be tested
@@ -222,6 +228,8 @@ There is no direct page, but if the camera sees a registered QR plate, it direct
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DetailedTC_Survey3.JPG)
 ### 6.16. LSP.SRB.01
 ![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DetailedTC_Survey4.JPG)
+### 6.17 LSP.CB.01
+![](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/blob/main/Wiki_Images/DTC_CreateButton.JPG)
 
 ## 7. Test Results
 ### 7.1. Individual Test Results
