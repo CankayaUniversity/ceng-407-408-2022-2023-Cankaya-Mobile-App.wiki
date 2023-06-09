@@ -158,6 +158,37 @@ Button to submit filled survey data.
 |---|---|---|---|
 | SSP.SSB.01 | 3.3.1 | H | After filling out all the questions in the survey, the survey completion process is finalized by clicking the submit button, and the data is saved. |
 
+### 5.7. Home Page (HP)
+### 5.7.1. Subfeatures to be tested
+### 5.7.1.1. Home Page Button(HP.HPB)
+A button that leads to the university's homepage.
+
+### 5.7.2. Test Cases
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| HP.HPB.01 | 3.3.1 | M | A button that leads to the university's homepage.  |
+
+### 5.8. Announcement Page (AP)
+### 5.8.1. Subfeatures to be tested
+### 5.8.1.1. Announcement Page Button(AP.APB)
+A button that leads to the university's announcement.
+
+### 5.8.2. Test Cases
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| AP.APB.01 | 3.3.1 | M | A button that leads to the university's announcement.  |
+
+### 5.9. QR Bus Page (QPB)
+### 5.9.1. Subfeatures to be tested
+### 5.9.1.1. Camera(C.QPB)
+There is no direct page, but if the camera sees a registered QR plate, it directly contacts the database and redirects it to the APPROVE or DENIED page.
+
+### 5.9.2. Test Cases
+| TC ID | Requirement | Priority | Scenario Description |
+|---|---|---|---|
+| SSP.SDL.01 | 3.3.1 | M | When a QR with a license plate is seen, the camera directly communicates with the database and directs it to the APPROVE or DENIED page if it is registered or not.  |
+
+
 ## 6. DETAILED TEST CASES
 ### 6.1. LP.EPI.01
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/assets/48026999/dd64fa63-1114-4da2-b42d-5df22b4faebb)
