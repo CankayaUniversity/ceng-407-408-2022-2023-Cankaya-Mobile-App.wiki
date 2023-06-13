@@ -19,3 +19,7 @@ Our project is Çankaya University Mobile Application. We aim to add QR Attendan
 * [407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/wiki/CENG407-Presentation)
 * [Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/wiki/Test-Plan-&-Results)
 * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/wiki/User-Manual)
+* [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/wiki/CENG408-Project-Report)
+* [Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/wiki/Demo-Video)
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/wiki/Project-Poster)
+* [Website](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Cankaya-Mobile-App/wiki/Website)
